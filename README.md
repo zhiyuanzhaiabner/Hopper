@@ -111,7 +111,7 @@ hopper_v0/
       alternatively, if you plan to develop applications for macOS, you can install the full Xcode from apple's official online website. it is like 40 gigabytes or what. you probably don't need it
    3. **Installing brew**
       run this command: 
-      ```
+      ```bash
       /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
       ```
    4. **Installing python**
@@ -120,16 +120,16 @@ hopper_v0/
       brew install python
       ```
       verify with
-      ```
+      ```bash
       python3 --version
       ```
    6. **Installing pip**
       pip should come with the python installer verify it by running:
-      ```
+      ```bash
       pip3 --version
       ```
-      if pip is not there install it via:
-      ```
+      if pip is not there install it via, or else skip:
+      ```bash
       python3 -m ensurepip --upgrad
       ```
       Once installed, update pip to its latest version:
@@ -137,22 +137,22 @@ hopper_v0/
       python3 -m pip install --upgrade pip
       ```
       (Note: If you have multiple Python versions installed—such as Python 3.12 alongside Python 3.14—target the specific version       directly, such as python3.12 -m ensurepip --upgrade.)
-   7. ** Install all dependencies except xgboost
+   7. ** Install all dependencies except xgboost**
       run this command, DO NOT use sudo elavation:
-      ```
+      ```bash
       pip3 install pandas python-docx scikit-learn joblib
       ```
    8. **installing libomp**
       on macOS to run xgboost you need libom, first try installing it via brew:
-      ```
+      ```bash
       brew install libomp
       ```
       if it does not work, install macports(no letters will come out when you type your administrator password):
-      ```
+      ```bash
       sudo xcodebuild -license accept
       ```
       then download and build macports(same thing about sudo commands):
-      ```
+      ```bash
       curl -O https://distfiles.macports.org/MacPorts/MacPorts-2.12.7.tar.bz2
       tar xf MacPorts-2.12.7.tar.bz2
       cd MacPorts-2.12.7/
@@ -161,23 +161,23 @@ hopper_v0/
       sudo make install
       ```
       then update your shell path:
-      ```
+      ```bash
       echo 'export PATH="/opt/local/bin:/opt/local/sbin:$PATH"' >> ~/.zprofile
       source ~/.zprofile
       ```
       *(Note: If you use Bash, replace ~/.zprofile with ~/.bash_profile in both commands.)*
       after that, verify:
-      ```
+      ```bash
       sudo port -v selfupdate
       port version
       ```
       and finally, remove the installer:
-      ```
+      ```bash
       cd .. && rm -rf MacPorts-2.12.7 MacPorts-2.12.7.tar.bz2
       ```
    9. **Install Xgboost**
        you've gone a long way, now final step, run:
-      ```
+      ```bash
       pip3 install xgboost
       ```
       
