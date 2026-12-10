@@ -101,7 +101,7 @@ hopper_v0/
 
 
 
-## APPENDIX: INSTALLING TOOLS YOU NEED FOR SETUP(FOR MACOS)
+## APPENDIX A: INSTALLING TOOLS YOU NEED FOR SETUP(FOR MACOS)
 
    1. **Installing command line developer tools**
       run this command, it will install command line developer tools(not the whole Xcode):
@@ -181,3 +181,7 @@ hopper_v0/
       pip3 install xgboost
       ```
       
+## APPENDIX B: WARRANTY
+Please do not use this model to do your homework unless you want to get something like 50%. This model is trained on claude data and only claude data, so even if you teacher uses chatGPT or gemini to make the homework, you will probably get an even lower score. 
+I am not responsible if you use this model to do your work and gets an F on the report card, you should probably use your own brain.
+This project is for fun only and is used to demostrate the repetetive patterns in even fronteir large language models.
