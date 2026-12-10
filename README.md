@@ -1,4 +1,4 @@
-# hopper_v0
+# hopper
 
 Blindfolded tabular ML classifier predicting multiple-choice answer patterns (`A`, `B`, `C`, `D`) on LLM-generated physics exams (600 questions across 3 independent sessions: `Set A`, `Set B`, `Set C`).
 
