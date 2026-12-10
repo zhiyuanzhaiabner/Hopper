@@ -103,17 +103,18 @@ hopper_v0/
 
 ## APPENDIX: INSTALLING TOOLS YOU NEED FOR SETUP(FOR MACOS)
 
-   1. **Installing command line developer tools
+   1. **Installing command line developer tools**
       run this command, it will install command line developer tools(not the whole Xcode):
       ```bash
       xcode-select --install
       ```
-   3. **Installing brew
+      alternatively, if you plan to develop applications for macOS, you can install the full Xcode from apple's official online website. it is like 40 gigabytes or what. you probably don't need it
+   3. **Installing brew**
       run this command: 
       ```
       /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
       ```
-   4. **Installing python
+   4. **Installing python**
       run this command, DO NOT run it with sudo elavation:
       ```bash
       brew install python
@@ -122,7 +123,7 @@ hopper_v0/
       ```
       python3 --version
       ```
-   6. **Installing pip
+   6. **Installing pip**
       pip should come with the python installer verify it by running:
       ```
       pip3 --version
@@ -141,7 +142,7 @@ hopper_v0/
       ```
       pip3 install pandas python-docx scikit-learn joblib
       ```
-   8. ** installing libomp
+   8. **installing libomp**
       on macOS to run xgboost you need libom, first try installing it via brew:
       ```
       brew install libomp
@@ -174,7 +175,7 @@ hopper_v0/
       ```
       cd .. && rm -rf MacPorts-2.12.7 MacPorts-2.12.7.tar.bz2
       ```
-   9. Install Xgboost
+   9. **Install Xgboost**
        you've gone a long way, now final step, run:
       ```
       pip3 install xgboost
