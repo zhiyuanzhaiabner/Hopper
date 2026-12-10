@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+~$*.docx
+models/*.joblib
+Training_data/raw/

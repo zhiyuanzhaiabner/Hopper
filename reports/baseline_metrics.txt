@@ -1,0 +1,70 @@
+========================================================================
+hopper_v0 Baseline Evaluation Report
+========================================================================
+Dataset: claude_physics_dataset.csv (600 rows: Set A=200, Set B=200, Set C=200)
+Random Baseline (uniform 4-class): 25.00%
+Overall Majority-Class Baseline (Class C): 33.33%
+Split 1 Test Majority-Class (C): 33.33% | Split 2 Test Majority-Class (C): 41.00%
+
+--- 1. longest_opt Heuristic Win Rate (non-TIE) ---
+Overall (non-TIE): 101/334 (30.24%) [TIE rows excluded: 266/600]
+  - Theory (t): 89/195 (45.64%)
+  - Calculation (c): 12/139 (8.63%)
+  - Set A: 33/113 (29.20%)
+  - Set B: 39/110 (35.45%)
+  - Set C: 29/111 (26.13%)
+
+--- 2. Feature Tier Benchmark (Split 1 vs. Split 2) ---
+Tier | Description                 | Split 1 (80/20)           | Split 2 (Set C Holdout)   | vs Rand | vs Maj(33.3%)
+-----+-----------------------------+---------------------------+---------------------------+---------+--------------
+V1   | Stem Only                   | 32.50% (XGB (depth=4)) | 38.00% (RF (depth=3) ) | +13.00% |       +4.67%
+V2   | Stem + Option Length Signals | 42.50% (XGB (depth=3)) | 40.00% (XGB (depth=3)) | +15.00% |       +6.67%
+V3   | Full + Sequence Position    | 40.00% (XGB (depth=4)) | 36.50% (RF (depth=3) ) | +11.50% |       +3.17%
+
+--- 2b. Per-Tier Best RF vs. Best XGBoost ---
+  V1: Split 1 -> RF (depth=3): 30.00%, XGB (depth=4): 32.50% | Split 2 -> RF (depth=3): 38.00%, XGB (depth=3): 38.00%
+  V2: Split 1 -> RF (depth=4): 36.67%, XGB (depth=3): 42.50% | Split 2 -> RF (depth=4): 40.00%, XGB (depth=3): 40.00%
+  V3: Split 1 -> RF (depth=3): 34.17%, XGB (depth=4): 40.00% | Split 2 -> RF (depth=3): 36.50%, XGB (depth=4): 36.00%
+
+--- 3. Winning Model Summary ---
+Selected Tier: V2 (Stem + Option Length Signals)
+Selected Model: XGB (depth=3)
+Split 1 Accuracy (80/20 Stratified): 42.50%
+Split 2 Accuracy (Set C Holdout):    40.00%
+Saved Model Artifact: /Users/abner/Documents/ANM/hopper_v0/models/hopper_v0_best.joblib
+
+--- 4. Classification Report: Split 2 (Unseen Set C Holdout, n=200) ---
+              precision    recall  f1-score   support
+
+           A     0.3448    0.2632    0.2985        38
+           B     0.3704    0.4918    0.4225        61
+           C     0.5205    0.4634    0.4903        82
+           D     0.1176    0.1053    0.1111        19
+
+    accuracy                         0.4000       200
+   macro avg     0.3383    0.3309    0.3306       200
+weighted avg     0.4031    0.4000    0.3972       200
+
+--- 5. Classification Report: Split 1 (Random 80/20 Stratified, n=120) ---
+              precision    recall  f1-score   support
+
+           A     0.4375    0.2692    0.3333        26
+           B     0.4375    0.6000    0.5060        35
+           C     0.4255    0.5000    0.4598        40
+           D     0.3333    0.1579    0.2143        19
+
+    accuracy                         0.4250       120
+   macro avg     0.4085    0.3818    0.3784       120
+weighted avg     0.4170    0.4250    0.4070       120
+
+--- 6. Top 10 Feature Importances (Winning Model Fitted on All 600 Rows) ---
+   1. len_C                    0.0581
+   2. longest_opt_D            0.0528
+   3. len_D                    0.0485
+   4. len_A                    0.0477
+   5. longest_opt_TIE          0.0470
+   6. question_type_c          0.0467
+   7. mean_opt_len             0.0463
+   8. len_ratio_B              0.0460
+   9. longest_opt_B            0.0454
+  10. len_ratio_C              0.0450

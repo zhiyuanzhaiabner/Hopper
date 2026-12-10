@@ -1,0 +1,70 @@
+================================================================================
+hopper_v0 V4 Structural Upgrade & 3-Fold Leave-One-Set-Out CV Report
+================================================================================
+Dataset: claude_physics_dataset.csv (600 rows: Set A=200, Set B=200, Set C=200)
+Random Baseline: 25.00% | Overall Majority Class (C): 33.33%
+Per-Set Majority Class (C): Set A=29.50%, Set B=29.50%, Set C=41.00%
+
+--- 1. V4 Structural Feature Summary ---
+  - Options with decimal point: 563 / 2400 option slots
+  - Options with minus sign: 62 / 2400 option slots
+  - Options with qualifying punctuation (>0): 94 / 2400 option slots
+  - is_unique_precision rows: 67/600 | Win rate when unique: 5/67 (7.46%)
+
+--- 2. Model Benchmark: V2 vs. V4 (Stratified 5-Fold CV & 3-Fold LOSO CV) ---
+Tier | Model          | 5-Fold CV (mean ± std) | Set A  | Set B  | Set C  | LOSO Mean ± Std
+-----+----------------+------------------------+--------+--------+--------+-----------------
+V2   | XGB (depth=2)  | 38.50% ± 2.71%       | 38.50% | 40.00% | 38.50% | 39.00% ± 0.71%
+V2   | XGB (depth=3)  | 39.50% ± 2.92%       | 41.00% | 41.00% | 40.00% | 40.67% ± 0.47%
+V2   | RF (depth=3)   | 34.33% ± 2.86%       | 31.00% | 32.50% | 37.00% | 33.50% ± 2.55%
+V2   | RF (depth=4)   | 37.00% ± 3.79%       | 31.50% | 37.50% | 40.00% | 36.33% ± 3.57%
+V2   | LogReg (C=0.5) | 37.00% ± 3.97%       | 36.50% | 37.00% | 36.50% | 36.67% ± 0.24%
+V2   | LogReg (C=1.0) | 36.33% ± 3.60%       | 36.00% | 36.00% | 37.00% | 36.33% ± 0.47%
+V4   | XGB (depth=2)  | 35.83% ± 2.36%       | 37.50% | 37.00% | 37.00% | 37.17% ± 0.24%
+V4   | XGB (depth=3)  | 37.00% ± 1.80%       | 36.50% | 38.50% | 39.00% | 38.00% ± 1.08%
+V4   | RF (depth=3)   | 35.17% ± 2.26%       | 32.00% | 34.50% | 37.50% | 34.67% ± 2.25%
+V4   | RF (depth=4)   | 36.50% ± 2.86%       | 32.00% | 35.00% | 40.00% | 35.67% ± 3.30%
+V4   | LogReg (C=0.5) | 34.17% ± 3.80%       | 29.50% | 38.00% | 37.50% | 35.00% ± 3.89%
+V4   | LogReg (C=1.0) | 34.67% ± 3.89%       | 31.50% | 37.00% | 36.50% | 35.00% ± 2.48%
+
+--- 3. Head-to-Head Tier Comparison ---
+Best V2: XGB (depth=3) | 5-Fold CV=39.50% | LOSO=40.67%
+Best V4: XGB (depth=3) | 5-Fold CV=37.00% | LOSO=38.00%
+Delta (V4 - V2): LOSO=-2.67%, 5-Fold CV=-2.50%
+Model Artifact Status: PRESERVED -> V4 did not beat V2 on LOSO CV; kept existing /Users/abner/Documents/ANM/hopper_v0/models/hopper_v0_best.joblib
+
+--- 4. Pooled 600-Row LOSO Classification Report (V2 - XGB (depth=3)) ---
+              precision    recall  f1-score   support
+
+           A     0.4318    0.2969    0.3519       128
+           B     0.4105    0.4432    0.4262       176
+           C     0.4275    0.5750    0.4904       200
+           D     0.2453    0.1354    0.1745        96
+
+    accuracy                         0.4067       600
+   macro avg     0.3788    0.3626    0.3607       600
+weighted avg     0.3943    0.4067    0.3915       600
+
+--- 5. Top 10 Features (V2 - XGB (depth=3), importance) ---
+   1. len_C                      0.0581
+   2. longest_opt_D              0.0528
+   3. len_D                      0.0485
+   4. len_A                      0.0477
+   5. longest_opt_TIE            0.0470
+   6. question_type_c            0.0467
+   7. mean_opt_len               0.0463
+   8. len_ratio_B                0.0460
+   9. longest_opt_B              0.0454
+  10. len_ratio_C                0.0450
+
+--- 6. Top 10 Features for Best V4 (XGB (depth=3), importance) ---
+   1. longest_opt_C              0.0360
+   2. longest_opt_B              0.0343
+   3. digits_C                   0.0319
+   4. question_type_t            0.0317
+   5. len_C                      0.0312
+   6. len_ratio_B                0.0292
+   7. shortest_opt_A             0.0290
+   8. question_type_c            0.0290
+   9. len_D                      0.0285
+  10. len_A                      0.0270

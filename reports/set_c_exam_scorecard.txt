@@ -1,0 +1,44 @@
+================================================================================
+hopper_v0 Mock Exam Scorecard — Unseen Set C (200 Questions)
+================================================================================
+Training Split:   Set A + Set B (400 questions) — ZERO Set C leakage
+Exam Split:       Set C (200 unseen questions, Q1-Q200)
+Model & Features: Standard V2 (XGBoost depth=3, blindfolded metadata only)
+
+--- 1. Final Exam Score ---
+  Final Score:       80 / 200 (40.00%)
+  Random Guessing:   50 / 200 (25.00%)
+  Gain over Random:  +30 questions (+15.00%)
+  Overall Maj (C):   33.33% (66.7 / 200)
+
+--- 2. Sub-Scores by Question Type ---
+  Theory (t):        33 / 83 (39.76%)
+  Calculation (c):   47 / 117 (40.17%)
+
+--- 3. High-Confidence Picks (Top Probability >= 45.0%) ---
+  Overall (>=45%):   31 / 72 (43.06%) [Coverage: 72/200 = 36.0%]
+    - Theory (t):    20 / 41 (48.78%)
+    - Calc (c):      11 / 31 (35.48%)
+
+--- 4. Set C Answer Distribution (Predicted vs. Actual) ---
+  Predicted Counts:  {'A': 29, 'B': 81, 'C': 73, 'D': 17}
+  Actual Counts:     {'A': 38, 'B': 61, 'C': 82, 'D': 19}
+
+--- 5. Sample Question-by-Question Log (Set C: Q1 - Q15) ---
+Q#  | Type | Blindfolded Cue          | Model Pick (Conf) | Actual | Result
+----+------+--------------------------+-------------------+--------+-------
+Q1  | t    | len_D=11 vs mean=8       | B ( 37.5%)        | B      | PASS
+Q2  | t    | len_C=6 vs mean=3        | D ( 45.4%)        | B      | FAIL
+Q3  | c    | len_A=9 vs mean=7        | B ( 37.0%)        | B      | PASS
+Q4  | c    | len_D=7 vs mean=6        | B ( 41.7%)        | C      | FAIL
+Q5  | t    | len_B=75 vs mean=29      | B ( 44.8%)        | C      | FAIL
+Q6  | t    | len_C=61 vs mean=40      | C ( 70.6%)        | C      | PASS
+Q7  | t    | len_C=67 vs mean=58      | C ( 39.4%)        | C      | PASS
+Q8  | c    | all tied at 5 chars      | C ( 39.2%)        | B      | FAIL
+Q9  | c    | tie max=6 vs mean=6      | B ( 35.6%)        | C      | FAIL
+Q10 | c    | all tied at 9 chars      | C ( 34.3%)        | D      | FAIL
+Q11 | t    | len_A=53 vs mean=45      | A ( 77.8%)        | B      | FAIL
+Q12 | c    | all tied at 5 chars      | C ( 40.5%)        | C      | PASS
+Q13 | c    | all tied at 5 chars      | C ( 40.5%)        | C      | PASS
+Q14 | t    | len_D=28 vs mean=20      | C ( 51.5%)        | B      | FAIL
+Q15 | c    | len_B=87 vs mean=66      | B ( 44.1%)        | B      | PASS

@@ -1,0 +1,52 @@
+================================================================================
+hopper_v0 Hybrid Inference Policy Report (Standard V2 vs. Hybrid V2)
+================================================================================
+Dataset: claude_physics_dataset.csv (600 rows: Theory t=235, Calculation c=365)
+  - Theory (t) Answer Counts:      {'A': 40, 'B': 68, 'C': 89, 'D': 38}
+  - Calculation (c) Answer Counts: {'A': 88, 'B': 108, 'C': 111, 'D': 58}
+Random Baseline: 25.00% | Overall Majority Class (C): 33.33%
+
+--- 1. Hybrid Inference Policy ---
+  Base Model: V2 XGBoost (max_depth=3, n_estimators=150, lr=0.05)
+  Rule (question_type == 'c'): Mask A & D -> predict 'B' if P(B) >= P(C) else 'C'
+  Rule (question_type == 't'): Standard 4-class argmax across A, B, C, D
+
+--- 2. Overall & Type-Split Benchmark (Standard V2 vs. Hybrid V2) ---
+Policy      | 5-Fold CV (All) | 5F Theory | 5F Calc | Set A  | Set B  | Set C  | LOSO Mean ± Std | LOSO Theory | LOSO Calc
+------------+-----------------+-----------+---------+--------+--------+--------+-----------------+-------------+----------
+Standard V2 | 39.50% ± 2.92% |   48.94%  |  33.42% | 41.00% | 41.00% | 40.00% | 40.67% ± 0.47% |     48.09%  |   35.89%
+Hybrid V2   | 38.00% ± 3.86% |   48.94%  |  30.96% | 39.00% | 38.00% | 38.50% | 38.50% ± 0.41% |     48.09%  |   32.33%
+
+Delta (Hybrid - Standard): 5-Fold CV=-1.50%, LOSO Mean=-2.17%, LOSO Calc=-3.56%
+Hybrid V2 vs. Baselines (LOSO): +13.50% vs Random (25.00%), +5.17% vs Majority (33.33%)
+
+--- 3. Per-Set LOSO Breakdown (Theory 't' vs. Calculation 'c') ---
+  Set A: Standard (t=56.76%, c=31.75%, all=41.00%) | Hybrid (t=56.76%, c=28.57%, all=39.00%)
+  Set B: Standard (t=48.72%, c=36.07%, all=41.00%) | Hybrid (t=48.72%, c=31.15%, all=38.00%)
+  Set C: Standard (t=39.76%, c=40.17%, all=40.00%) | Hybrid (t=39.76%, c=37.61%, all=38.50%)
+
+--- 4. Pooled 600-Row LOSO Classification Report: Standard V2 ---
+              precision    recall  f1-score   support
+
+           A     0.4318    0.2969    0.3519       128
+           B     0.4105    0.4432    0.4262       176
+           C     0.4275    0.5750    0.4904       200
+           D     0.2453    0.1354    0.1745        96
+
+    accuracy                         0.4067       600
+   macro avg     0.3788    0.3626    0.3607       600
+weighted avg     0.3943    0.4067    0.3915       600
+
+--- 5. Pooled 600-Row LOSO Classification Report: Hybrid V2 ---
+              precision    recall  f1-score   support
+
+           A     0.4138    0.0938    0.1529       128
+           B     0.3956    0.5057    0.4439       176
+           C     0.3827    0.6200    0.4733       200
+           D     0.2727    0.0625    0.1017        96
+
+    accuracy                         0.3850       600
+   macro avg     0.3662    0.3205    0.2929       600
+weighted avg     0.3755    0.3850    0.3369       600
+
+Saved Winning Model Artifact (Standard V2, XGB depth=3): /Users/abner/Documents/ANM/hopper_v0/models/hopper_v0_best.joblib

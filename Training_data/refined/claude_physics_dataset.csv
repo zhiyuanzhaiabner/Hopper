@@ -1,0 +1,601 @@
+source_set,question_num,question_text,question_length,question_type,len_A,len_B,len_C,len_D,mod_8,mod_4,answer,digits_A,digits_B,digits_C,digits_D,has_decimal_A,has_decimal_B,has_decimal_C,has_decimal_D,has_minus_A,has_minus_B,has_minus_C,has_minus_D,punct_A,punct_B,punct_C,punct_D
+Set A,1,The moment of a force about a pivot is best described as:,57,t,48,40,100,46,1,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,2,Which of the following is a correct SI unit for the moment of a force?,70,t,3,3,6,3,2,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,3,A 40 N force is applied perpendicular to a wrench at a point 0.25 m from the bolt. What is the moment about the bolt?,117,c,7,7,10,6,3,3,D,2,3,5,2,1,0,1,0,0,0,0,0,0,0,0,0
+Set A,4,Which change would double the moment of a force applied to a door about its hinges?,83,t,52,60,37,42,4,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,5,A force whose line of action passes directly through the pivot produces a moment that is:,89,t,7,29,35,4,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,6,A 15 N force acts perpendicular to a lever at 0.60 m from the pivot. What is the moment?,88,c,6,7,6,8,6,2,B,2,2,2,3,0,1,0,1,0,0,0,0,0,0,0,0
+Set A,7,Why is the handle of a door placed far from the hinges?,55,t,74,31,33,31,7,3,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,8,"For an extended object to be in static equilibrium, which condition(s) must be true?",84,t,31,32,50,43,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,9,A 30 kg child sits 2.0 m from the pivot of a seesaw. Where must a 40 kg child sit on the opposite side to balance it?,117,c,5,5,5,6,1,1,A,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,10,A uniform meter stick is pivoted at its 50 cm mark. A 2.0 N weight hangs at the 20 cm mark. What weight hung at the 80 cm mark balances the stick?,146,c,5,5,5,5,2,2,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,11,A uniform meter stick is pivoted at its 50 cm mark. A 3.0 N weight hangs at the 20 cm mark. What force must hang at the 90 cm mark to balance the stick?,152,c,5,5,5,6,3,3,D,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,12,Where is the center of mass of a uniform meter stick?,53,t,10,17,17,17,4,0,C,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,13,A 2.0 kg mass is at x = 0 and a 6.0 kg mass is at x = 4.0 m. What is the x-coordinate of their center of mass?,110,c,5,5,5,5,5,1,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,14,Which object has its center of mass outside the material of the object?,71,t,14,13,13,19,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+Set A,15,A 5.0 kg mass is at x = 1.0 m and a 3.0 kg mass is at x = 5.0 m. Where is the center of mass?,93,c,5,5,5,5,7,3,D,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,16,A uniform 4.0 m beam weighing 100 N is hinged at its left end and held horizontal by a vertical cable attached at its right end. What is the tension in the cable?,162,c,4,4,5,5,0,0,B,2,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,17,A uniform 6.0 m beam weighing 200 N rests on supports at each end. A 300 N person stands 2.0 m from the left end. What is the upward force exerted by the right support?,168,c,5,5,5,5,1,1,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,18,"In a lever where the fulcrum is located between the effort and the load (like a seesaw), the lever is classified as:",116,t,11,12,11,11,2,2,A,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+Set A,19,A wheelbarrow has the load between the fulcrum (wheel) and the effort (handles). It is a:,89,t,17,18,17,6,3,3,B,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+Set A,20,Tweezers have the effort applied between the fulcrum and the load. They are a:,78,t,17,18,17,5,4,0,C,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+Set A,21,A lever has an effort arm of 1.2 m and a load arm of 0.30 m. What is its ideal mechanical advantage?,100,c,4,3,4,3,5,1,D,3,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,22,A lever has a load arm of 0.50 m and an effort arm of 2.0 m. What effort force is needed to lift a 600 N load at constant speed (ideal lever)?,142,c,5,5,5,6,6,2,A,3,3,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,23,A nonzero net moment on an object causes:,41,t,17,20,18,17,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,24,"Taking counterclockwise as positive, a 10 N force acts counterclockwise at 0.50 m from a pivot and a 6.0 N force acts clockwise at 1.0 m from the pivot (both perpendicular to the lever). What is the net moment?",210,c,24,23,17,1,0,0,C,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0,0
+Set A,25,A 20 N force is applied to a 0.40 m wrench at an angle of 30° to the wrench (the angle between the force and the wrench). What is the moment about the bolt?,156,c,7,7,7,7,1,1,D,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,26,"For a given force and lever length, the moment is greatest when the angle between the force and the lever is:",109,t,2,3,3,4,2,2,C,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,27,A 50 N force acts at 60° to a lever arm of length 0.20 m. What is the moment about the pivot?,93,c,7,7,6,7,3,3,B,2,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0
+Set A,28,"A uniform 2.0 m, 6.0 kg board is supported at a point 0.50 m from its left end. What mass placed at the left end keeps the board balanced?",138,c,6,6,6,5,4,0,C,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set A,29,Which statement about center of gravity and center of mass is correct?,70,t,59,35,51,65,5,1,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,30,An object is more stable against tipping when:,46,t,49,38,46,19,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,31,An object will tip over when the vertical line through its center of mass falls:,80,t,15,30,26,16,7,3,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,32,A uniform 1.5 kg rod of length 0.80 m is held horizontal and pivoted at one end. What is the moment of the rod's weight about the pivot?,136,c,7,8,7,8,0,0,A,2,3,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,33,A 120 N force applied perpendicular to a 0.50 m wrench turns a bolt. What force is needed to produce the same moment if applied at 0.25 m from the bolt?,152,c,4,5,5,5,1,1,C,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,34,Two children of equal weight sit on a seesaw. One sits 1.5 m from the pivot and the other sits 1.0 m from the pivot. What happens?,130,c,41,25,41,45,2,2,A,2,0,2,0,1,0,1,0,0,0,0,0,0,0,0,0
+Set A,35,"A beam can rotate about a pivot. All forces are perpendicular to the beam. An 80 N force acts counterclockwise at 2.0 m, a 50 N force acts clockwise at 3.0 m, and a 20 N force acts clockwise at 1.0 m. What is the net moment?",224,c,23,1,24,16,3,3,D,2,1,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,36,"A uniform, light meter stick is pivoted at the 50 cm mark. A 0.30 kg mass hangs at the 10 cm mark. What mass hung at the 70 cm mark balances it?",144,c,7,7,7,7,4,0,B,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,37,"If an object is in rotational equilibrium, the net moment about any axis is:",76,t,28,8,4,22,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,38,Moving the fulcrum of a lever closer to the load (while the effort stays in place) makes the effort required to lift the load:,126,t,6,9,4,7,6,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,39,A 1.5 m crowbar is pivoted 0.10 m from the load end. The effort is applied at the far end (1.4 m from the pivot). What effort lifts a 1400 N load?,146,c,5,5,6,4,7,3,A,3,3,4,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,40,A 3.0 m diving board of negligible mass is anchored at one end and rests on a support (fulcrum) 1.0 m from the anchored end. A 60 kg diver stands at the free end. What downward force must the anchor exert on the board?,218,c,5,6,6,6,0,0,B,3,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,41,"Three masses lie on a line: 1.0 kg at x = 0, 2.0 kg at x = 3.0 m, and 3.0 kg at x = 6.0 m. What is the center of mass?",118,c,5,5,5,5,1,1,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,42,"A 2.0 kg mass is at (0, 0), another 2.0 kg mass is at (4.0 m, 0), and a 4.0 kg mass is at (0, 4.0 m). What are the coordinates of the center of mass?",149,c,14,14,14,14,2,2,C,4,4,4,4,1,1,1,1,0,0,0,0,3,3,3,3
+Set A,43,The same force is applied perpendicular to a door at 0.90 m from the hinge and at 0.10 m from the hinge. The ratio of the moment at 0.90 m to the moment at 0.10 m is:,166,c,1,1,1,2,3,3,A,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,44,"A uniform 2.0 kg rod, 1.0 m long, is held horizontally and pivoted at one end. What is the moment of its weight about the pivot?",128,c,7,7,8,7,4,0,B,2,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,45,A 5.0 kg lamp hangs from the end of a 0.60 m horizontal arm of negligible mass attached to a wall. What is the moment about the wall?,133,c,7,7,6,6,5,1,D,2,2,2,2,1,1,0,0,0,0,0,0,0,0,0,0
+Set A,46,"Two equal and opposite parallel forces, not along the same line, act on a steering wheel at opposite sides. The net force and net moment are:",141,t,9,34,34,12,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0
+Set A,47,A 12 kg child sits 2.5 m from the pivot of a seesaw. At what distance from the pivot must a 60 kg adult sit on the other side to balance?,137,c,6,6,5,6,7,3,A,3,3,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,48,A uniform 1.0 m rod of mass 0.50 kg is balanced on a pivot 0.30 m from its left end by a mass M hung at the left end (0 m). What is M?,134,c,7,7,7,7,0,0,C,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,49,Which force and distance (force perpendicular to the lever) give a moment of 12 N·m?,84,c,10,10,10,12,1,1,A,2,2,2,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,50,A uniform 5.0 m beam weighing 400 N is hinged to a wall at one end and held horizontal by a vertical rope attached 4.0 m from the hinge. What is the tension in the rope?,169,c,5,5,5,5,2,2,B,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,51,The normal force on an object resting on a surface is best described as:,72,t,35,63,58,32,3,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,52,A 5.0 kg block rests on a horizontal floor. What is the normal force on the block?,82,c,5,4,4,3,4,0,C,2,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0
+Set A,53,A 10 kg box rests on the floor. A person pushes straight down on it with 30 N. What is the normal force from the floor on the box?,130,c,5,4,4,4,5,1,A,3,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,54,"A 10 kg box rests on the floor. A rope pulls straight up on it with 40 N, but the box stays on the floor. What is the normal force on the box?",142,c,4,4,5,4,6,2,D,2,2,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,55,The coefficient of static friction between a crate and the floor is 0.40. The normal force is 50 N. What is the maximum static friction force?,142,c,4,5,7,4,7,3,A,2,3,4,2,0,0,1,0,0,0,0,0,0,0,0,0
+Set A,56,"For most surfaces, how does the coefficient of kinetic friction compare to the coefficient of static friction?",110,t,31,34,28,25,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,57,A 20 kg crate slides across a horizontal floor with μ_k = 0.30. What is the kinetic friction force?,99,c,5,4,5,8,1,1,B,2,2,3,5,1,0,0,1,0,0,0,0,0,0,0,0
+Set A,58,A box at rest on a rough floor is pushed horizontally with 15 N and does not move. The static friction force is:,112,c,3,17,23,35,2,2,C,1,2,2,0,0,0,0,0,0,0,0,0,0,0,1,0
+Set A,59,A 4.0 kg block is pulled across a frictionless horizontal surface by a 30 N horizontal force. What is its acceleration?,119,c,8,9,7,8,3,3,D,3,3,2,2,0,1,0,1,0,0,0,0,0,0,0,0
+Set A,60,The same 4.0 kg block is pulled with 30 N on a surface where μ_k = 0.20. What is its acceleration?,98,c,8,8,8,8,4,0,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,61,A 3.0 kg mass hangs at rest from a rope. What is the tension in the rope?,73,c,4,5,3,4,5,1,A,2,2,1,2,0,1,0,0,0,0,0,0,0,0,0,0
+Set A,62,A 2.0 kg mass hangs from a rope and accelerates upward at 3.0 m/s². What is the tension?,88,c,4,4,4,5,6,2,C,2,2,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set A,63,"A 3.0 kg block and a 2.0 kg block rest on a frictionless table, connected by a light string. A 25 N horizontal force pulls the 3.0 kg block directly away from the 2.0 kg block, so the 2.0 kg block trails behind. What is the tension in the string?",246,c,5,4,4,4,7,3,B,2,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set A,64,A free-body diagram for an object should include:,49,t,65,45,18,39,0,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,65,A block slides down a rough incline. Which set of forces appears on its free-body diagram?,90,t,64,28,66,60,1,1,C,0,0,0,0,0,0,0,0,0,0,0,0,3,0,2,2
+Set A,66,A 10 kg block slides down a frictionless 30° incline. What is its acceleration?,79,c,8,8,8,8,2,2,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,67,What is the component of the weight of a 10 kg block parallel to a 30° incline?,79,c,4,4,4,4,3,3,D,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,68,What is the normal force on a 10 kg block resting on a frictionless 30° incline?,80,c,4,4,4,5,4,0,B,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,69,"A 20 kg block rests on a 37° incline (sin 37° ≈ 0.60, cos 37° ≈ 0.80). What is the normal force?",96,c,5,5,5,5,5,1,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,70,A 5.0 kg block slides down a 30° incline with μ_k = 0.20. What is its acceleration?,83,c,8,8,8,8,6,2,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,71,"A block just begins to slide on an incline when the angle reaches θ. If μ_s = 0.58 (tan 30° ≈ 0.58), what is θ?",111,c,3,3,3,3,7,3,A,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,72,The angle at which a block begins to slide down an incline depends on:,70,t,21,28,34,22,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,73,A 2.0 kg block rests on a 25° incline without sliding (sin 25° ≈ 0.42). What is the static friction force on it?,112,c,6,5,6,5,1,1,B,3,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,74,A 50 N force parallel to the surface pulls a 10 kg block up a frictionless 20° incline (sin 20° ≈ 0.342). What is the block's acceleration up the incline?,154,c,8,8,8,9,2,2,C,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,75,"A block slides on its large face, then on its small face, across the same rough surface. The kinetic friction force is approximately:",133,t,24,24,17,13,3,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,76,A 25 kg crate on a level floor has μ_s = 0.50 and μ_k = 0.40. What minimum horizontal force starts it moving?,109,c,4,5,4,5,4,0,D,2,3,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,77,"For the same crate (25 kg, μ_s = 0.50, μ_k = 0.40), what horizontal force keeps it moving at constant velocity once it is sliding?",130,c,4,5,5,3,5,1,A,2,3,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,78,"In a tug-of-war, each team pulls on a rope with 500 N and the rope does not move. What is the tension in the rope?",114,c,3,5,6,5,6,2,B,1,3,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,79,"A 20 kg sign hangs at rest from two identical cables, each making an angle of 30° with the horizontal. What is the tension in each cable?",137,c,4,5,5,5,7,3,C,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,80,"A sign hangs from two identical cables. As the angle between each cable and the horizontal decreases (cables become flatter), the tension in each cable:",152,t,9,9,14,12,0,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,81,"In an Atwood machine, masses of 3.0 kg and 1.0 kg hang from a light string over a frictionless pulley. What is the magnitude of their acceleration?",147,c,8,8,8,8,1,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,82,What is the tension in the string in the Atwood machine of the previous question (3.0 kg and 1.0 kg)?,101,c,4,4,4,4,2,2,D,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,83,A 4.0 kg block on a frictionless table is connected by a string over a pulley to a hanging 2.0 kg mass. What is the acceleration of the system?,143,c,8,8,8,8,3,3,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,84,What is the tension in the string for the system in the previous question?,74,t,5,6,4,4,4,0,C,2,3,2,2,1,1,0,0,0,0,0,0,0,0,0,0
+Set A,85,Now the 4.0 kg block on the table has μ_k = 0.20 with the table; the hanging mass is still 2.0 kg. What is the acceleration?,124,c,8,8,8,8,5,1,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,86,The kinetic friction force on a sliding block is directed:,58,t,56,38,28,30,6,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,87,"When you walk forward, the friction force the ground exerts on the sole of your shoe points:",92,t,8,7,6,34,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Set A,88,A box of mass m on a level floor is pulled by a rope with tension F at angle θ above the horizontal. The normal force is:,121,t,2,12,12,12,0,0,C,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+Set A,89,A 15 kg box is pulled by a rope with 60 N at 30° above horizontal. The coefficient of kinetic friction is 0.20. What is the acceleration of the box?,148,c,8,8,8,8,1,1,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,90,"In the previous question, what is the normal force on the box?",62,t,5,5,5,4,2,2,C,3,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,91,A 2.0 kg block is pressed against a vertical wall by a horizontal 40 N force. The coefficient of static friction is 0.60. Which statement is correct?,149,c,74,94,53,52,3,3,B,0,5,3,2,0,1,1,0,0,0,0,0,0,4,0,0
+Set A,92,A 50 kg crate is dragged at constant velocity across a level floor by a horizontal rope. The coefficient of kinetic friction is 0.30. What is the tension in the rope?,166,c,5,4,5,3,4,0,A,3,2,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,93,"For a block on an incline, which component of its weight is balanced by the normal force?",89,t,37,42,15,17,5,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,94,"As the angle of an incline increases from 0° to 90°, the normal force on a block resting on it:",95,c,9,9,14,24,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,95,"As the angle of an incline increases from 0° to 90°, the component of weight parallel to the incline:",101,c,9,14,9,10,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,96,A block slides down a 30° incline at constant speed. What is μ_k between the block and the incline?,99,c,4,4,4,4,0,0,C,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,97,A 1500 kg car is parked on a 10° hill (sin 10° ≈ 0.174). What force along the incline (from the brakes/friction) holds it in place?,131,c,11,11,11,11,1,1,A,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,98,A 100 kg crate is pushed up a frictionless 30° ramp at constant velocity by a force parallel to the ramp. What is the force?,124,c,5,5,5,5,2,2,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,99,"The same 100 kg crate is pushed up a 30° ramp at constant velocity, now with μ_k = 0.25. What force parallel to the ramp is required?",133,c,5,5,5,5,3,3,D,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,100,A 2.0 kg block rests on a 3.0 kg block. The coefficient of static friction between them is 0.50. The bottom block is pulled horizontally on a frictionless surface. What is the maximum acceleration of the bottom block before the top block slips?,244,c,8,8,8,9,4,0,A,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,101,Which of the following should NOT be drawn as a force on a free-body diagram?,77,t,6,12,8,43,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,102,A 10 kg block rests on a rough surface with μ_s = 0.50. A 20 N horizontal force is applied and the block does not move. What is the friction force?,147,c,4,4,3,4,6,2,B,2,2,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,103,"The same 10 kg block (μ_s = 0.50, μ_k = 0.40) is now pushed with a 60 N horizontal force. What is its acceleration?",115,c,8,8,8,8,7,3,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,104,"Blocks of 1.0 kg, 2.0 kg, and 3.0 kg touch in a row on a frictionless surface. A 12 N force pushes on the 1.0 kg block, toward the others. What force does the 2.0 kg block exert on the 3.0 kg block?",198,c,4,5,5,5,0,0,C,2,2,2,2,0,1,1,1,0,0,0,0,0,0,0,0
+Set A,105,An 80 N block rests on a 60° incline without friction being considered for the perpendicular direction. What is the normal force?,129,c,4,4,4,4,1,1,A,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,106,The coefficient of friction has units of:,41,t,7,4,24,4,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+Set A,107,A block sliding on a surface has a normal force of 90 N and experiences a kinetic friction force of 36 N. What is μ_k?,118,c,4,3,4,2,3,3,A,3,2,4,2,1,1,0,0,0,0,0,0,0,0,0,0
+Set A,108,A 1200 kg car brakes with locked wheels on dry pavement (μ_k = 0.80). What is its deceleration?,95,c,8,8,8,7,4,0,B,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set A,109,Which change would increase the maximum static friction on a block at rest on a horizontal surface?,99,t,32,25,46,23,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,110,An 8.0 kg block on a level surface has μ_s = 0.35 and μ_k = 0.25. A 25 N horizontal force is applied. What is the friction force on the block?,142,c,4,6,3,4,6,2,D,2,3,1,2,0,1,0,0,0,0,0,0,0,0,0,0
+Set A,111,Newton's first law states that:,31,t,36,47,94,45,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,112,Which object has the greatest inertia?,38,t,13,13,11,10,0,0,A,2,2,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Set A,113,A passenger lurches forward when a bus brakes suddenly. This is best explained by Newton's:,91,t,10,9,18,9,1,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,114,A net force of 24 N acts on a 6.0 kg object. What is its acceleration?,70,c,8,9,7,8,2,2,A,2,3,2,3,1,1,0,0,0,0,0,0,0,0,0,0
+Set A,115,What net force is needed to accelerate a 1200 kg car at 2.5 m/s²?,65,c,5,8,8,6,3,3,D,3,5,5,4,0,0,1,0,0,0,0,0,0,1,0,0
+Set A,116,A net force of 50 N produces an acceleration of 2.0 m/s². What is the object's mass?,84,c,6,5,5,7,4,0,B,3,2,2,3,0,0,0,1,0,0,0,0,0,0,0,0
+Set A,117,"If both the net force on an object and its mass are doubled, the acceleration:",78,t,7,14,10,14,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,118,A book rests on a table. Which force is the third-law (action–reaction) partner of Earth's gravitational pull on the book?,122,t,41,43,34,43,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,119,"A large truck collides head-on with a small car. During the collision, the force the truck exerts on the car compared with the force the car exerts on the truck is:",164,t,7,7,18,4,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,120,The two forces in a Newton's third-law pair act on:,51,t,15,19,20,17,0,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,121,"A horse pulls a cart, and the cart pulls back on the horse with an equal and opposite force. Why can the cart still accelerate?",127,t,62,84,46,37,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set A,122,"In space, a 70 kg astronaut pushes on a 140 kg satellite with a 100 N force. What is the satellite's acceleration (ignore other forces)?",136,c,8,9,9,8,2,2,C,2,3,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,123,A rocket accelerates by expelling exhaust gases backward. This is best explained by Newton's:,93,t,9,10,9,18,3,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,124,A 2.0 kg object is acted on by a 10 N force to the east and a 4.0 N force to the west. What is its acceleration?,112,c,13,13,13,13,4,0,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,125,A 2.0 kg object is acted on by a 6.0 N force north and an 8.0 N force east. What is the magnitude of its acceleration?,118,c,8,8,7,8,5,1,B,2,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0
+Set A,126,A 60 kg person stands on a scale in an elevator accelerating upward at 2.0 m/s². What does the scale read?,106,c,5,5,5,5,6,2,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,127,The same person is in an elevator accelerating downward at 2.0 m/s². What does the scale read?,94,c,5,5,5,3,7,3,B,3,3,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,128,The elevator moves upward at a constant velocity of 3.0 m/s. What does the scale read for the 60 kg person?,107,c,5,15,15,3,0,0,A,3,3,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,129,An elevator's cable breaks and it falls freely. The reading on a scale on which a person is standing would be:,110,t,3,2,4,4,1,1,D,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,130,A skydiver falls at terminal velocity. Which statement is correct?,66,t,23,21,25,22,2,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,131,"A ball is thrown straight up. At the highest point of its path (ignoring air resistance), the ball's velocity and acceleration are:",131,t,9,42,45,42,3,3,C,0,0,2,2,0,0,1,1,0,0,0,0,0,1,1,1
+Set A,132,A 0.50 kg puck on frictionless ice starts at rest and experiences a constant 2.0 N force. What is its speed after 3.0 s?,120,c,7,6,6,7,4,0,B,2,2,2,2,1,0,0,1,0,0,0,0,0,0,0,0
+Set A,133,A 4.0 kg object starts from rest and is acted on by a 20 N net force for 2.0 s. How far does it travel?,103,c,4,4,5,4,5,1,A,2,2,2,2,0,0,1,0,0,0,0,0,0,0,0,0
+Set A,134,A 1000 kg car moving at 20 m/s is brought to rest in 5.0 s. What is the average braking force?,94,c,5,8,6,5,6,2,C,3,5,4,3,0,0,0,0,0,0,0,0,0,1,0,0
+Set A,135,A 0.20 kg ball is accelerated uniformly from rest to 30 m/s in 0.010 s. What average force acts on it?,102,c,5,4,5,6,7,3,C,2,2,3,4,1,0,0,0,0,0,0,0,0,0,0,0
+Set A,136,Why do a heavy object and a light object fall with the same acceleration near Earth's surface (ignoring air resistance)?,120,t,33,74,43,44,0,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set A,137,A crate slides across a floor at constant velocity. Which statement is true?,76,t,43,28,20,44,1,1,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,138,"A spacecraft far from any planet or star is moving and its engines are off. According to Newton's first law, the spacecraft will:",129,t,19,4,29,8,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,139,A 5.0 kg block and a 10 kg block touch on a frictionless surface. A 30 N force pushes the 5.0 kg block into the 10 kg block. What force does the 5.0 kg block exert on the 10 kg block?,183,c,4,4,4,4,3,3,D,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,140,A 3.0 kg block on a frictionless floor is pulled by a 15 N force directed 60° above the horizontal. What is its horizontal acceleration?,136,c,8,8,8,8,4,0,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,141,The same net force acts on a 2.0 kg object and a 4.0 kg object. Which statement is correct?,91,c,43,23,43,48,5,1,A,2,0,2,2,1,0,1,1,0,0,0,0,0,0,0,0
+Set A,142,"For a fixed mass, the slope of a graph of acceleration (vertical axis) versus net force (horizontal axis) equals:",113,t,1,3,2,1,6,2,B,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,143,A person pushes on a wall with 100 N and the wall does not move. The wall pushes back on the person with:,105,c,3,15,5,15,7,3,C,1,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,144,A swimmer moves forward through water. Which explanation uses Newton's third law?,81,t,79,37,36,40,0,0,A,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Set A,145,"On frictionless ice, a 50 kg skater pushes a 75 kg skater with a force of 60 N. What is the acceleration of the 50 kg skater?",125,c,9,8,8,9,1,1,B,3,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,146,A 10 kg bucket is lifted by a rope with an upward acceleration of 1.5 m/s². What is the tension in the rope?,108,c,4,4,5,4,2,2,C,2,2,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,147,The same 10 kg bucket is lowered with a downward acceleration of 1.5 m/s². What is the tension in the rope?,107,c,4,4,5,4,3,3,D,2,2,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,148,One newton is equivalent to:,28,t,8,9,10,11,4,0,B,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,2
+Set A,149,A 2.0 kg block experiences a constant net force of 8.0 N. By how much does its velocity change in 3.0 s?,104,c,6,7,6,7,5,1,A,2,2,2,2,0,1,0,1,0,0,0,0,0,0,0,0
+Set A,150,"An object is in equilibrium under three forces: 3.0 N east, 4.0 N north, and a third force F. What is F?",104,c,15,15,15,11,6,2,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,151,Newton's law of universal gravitation states that the gravitational force between two masses is:,96,t,89,51,129,33,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,152,"If the distance between two masses doubles, the gravitational force between them becomes:",89,t,13,14,19,19,0,0,D,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Set A,153,"If the distance between two masses triples, the gravitational force becomes:",76,t,12,12,16,12,1,1,A,2,2,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,154,"If one mass is doubled and the distance between the masses is halved, the gravitational force becomes:",102,t,16,16,16,17,2,2,C,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,155,"If both masses are doubled and the distance stays the same, the gravitational force becomes:",92,t,16,16,16,9,3,3,B,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,156,Two 1000 kg masses are 10 m apart (center to center). What is the gravitational force between them?,99,c,13,13,14,13,4,0,D,5,5,5,5,1,1,1,1,1,1,1,1,0,0,0,0
+Set A,157,Two 5.0 kg masses are 0.50 m apart. What is the gravitational force between them?,81,c,12,12,13,13,5,1,A,4,4,4,4,1,1,1,1,1,1,1,1,0,0,0,0
+Set A,158,Approximately what gravitational force does Earth exert on a 70 kg person standing on its surface?,98,c,4,5,5,11,6,2,B,2,3,2,4,0,0,1,1,0,0,0,0,0,0,0,0
+Set A,159,What is the weight of a 50 kg object at Earth's surface?,56,c,5,4,6,4,7,3,A,3,2,4,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,160,An astronaut travels from Earth to the Moon. Which of her quantities changes?,77,t,13,31,15,28,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,161,"On the Moon (g = 1.62 m/s²), what is the weight of a 60 kg astronaut?",69,c,5,4,5,5,1,1,B,3,2,3,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set A,162,Gravitational field strength g is measured in:,46,t,4,4,4,1,2,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,163,A planet has mass 6.0 × 10²⁴ kg and radius 6.4 × 10⁶ m. What is the gravitational field strength at its surface?,112,c,8,8,7,8,3,3,B,2,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0
+Set A,164,Earth's surface gravity is 9.8 N/kg. What is g at a distance of 2R from Earth's center (R = Earth's radius)?,108,c,8,8,8,8,4,0,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,165,"What is g at a height of 2R above Earth's surface (that is, 3R from Earth's center)?",84,c,8,8,9,8,5,1,D,2,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,166,What is the weight of a 100 kg object at a distance of 2R from Earth's center?,78,c,5,5,5,5,6,2,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,167,A planet has twice Earth's mass and the same radius as Earth. What is its surface gravity?,90,t,8,8,7,9,7,3,D,2,2,2,3,1,1,0,1,0,0,0,0,0,0,0,0
+Set A,168,A planet has the same mass as Earth but twice Earth's radius. What is its surface gravity?,90,t,8,8,9,8,0,0,B,2,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,169,A planet has twice Earth's mass and twice Earth's radius. What is its surface gravity?,86,t,9,8,8,8,1,1,C,3,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,170,A planet has four times Earth's mass and twice Earth's radius. What is its surface gravity?,91,t,7,9,8,8,2,2,C,2,3,2,2,0,1,1,1,0,0,0,0,0,0,0,0
+Set A,171,A 500 kg satellite is 7.0 × 10⁶ m from Earth's center. What gravitational force does Earth exert on it?,103,c,11,11,11,11,3,3,D,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,172,The gravitational force Earth exerts on the Moon compared with the force the Moon exerts on Earth is:,101,t,18,38,41,4,4,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0
+Set A,173,"Astronauts in orbit appear ""weightless"" because:",48,t,32,43,55,24,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,174,A spacecraft orbits 400 km above Earth's surface (r ≈ 6.77 × 10⁶ m from Earth's center). What is g at that location?,116,c,6,8,8,8,6,2,B,1,2,2,2,0,1,1,1,0,0,0,0,0,0,0,0
+Set A,175,"Using g = 9.8 m/s² at Earth's surface and R = 6.37 × 10⁶ m, what is Earth's mass?",81,c,13,13,13,13,7,3,B,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,176,A 3.0 kg mass and a 12 kg mass attract each other with a force of 4.0 × 10⁻⁹ N. How far apart are their centers?,112,c,6,5,6,6,0,0,D,3,2,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,177,At what point on the line between Earth and the Moon is the net gravitational force on a small object zero?,107,t,26,14,26,22,1,1,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,178,Masses of 4M and M are separated by a distance d. At what distance from M (on the line between them) is the net gravitational field zero?,137,c,3,3,3,4,2,2,B,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,179,Two objects attract each other with a force of 16 N at separation r. What is the force when the separation is 4r?,113,c,3,3,3,6,3,3,C,1,1,1,3,0,0,0,1,0,0,0,0,0,0,0,0
+Set A,180,A small mass sits midway between two identical large masses. The net gravitational force on the small mass is:,110,t,20,35,4,23,4,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,181,A 1.0 kg mass is 1.0 m from a 5.0 kg mass on one side and 2.0 m from an 8.0 kg mass on the opposite side (all in a line). What is the net gravitational force on the 1.0 kg mass?,177,c,36,36,36,36,5,1,D,6,6,6,6,1,1,1,1,1,1,1,1,0,0,0,0
+Set A,182,"Earth pulls on a falling apple, and the apple pulls on Earth with an equal force. Why is Earth's acceleration so small?",119,t,50,62,29,33,6,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,183,The universal gravitational constant G has units of:,52,t,7,4,8,4,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,184,Which statement about G is correct?,35,t,48,33,33,45,0,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,185,A graph of gravitational force versus separation distance between two masses has the shape of:,94,t,35,17,25,52,1,1,D,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Set A,186,A graph of gravitational force versus m₁ (with m₂ and r fixed) is:,66,t,17,10,34,11,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,187,The surface gravity of Jupiter is about 24.8 m/s². What is the weight of a 40 kg object there?,94,c,5,5,4,11,3,3,A,3,3,2,4,0,0,0,1,0,0,0,0,0,0,0,0
+Set A,188,An object weighs 98 N on Earth. What is its mass?,49,c,5,6,6,5,4,0,D,2,2,2,2,0,1,1,0,0,0,0,0,0,0,0,0
+Set A,189,"The object in the previous question (weight 98 N on Earth) is taken to the Moon, where g = 1.6 m/s². What is its weight there?",126,c,4,4,4,5,5,1,C,2,2,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set A,190,"Using M_Earth = 5.97 × 10²⁴ kg, M_Moon = 7.35 × 10²² kg, and r = 3.84 × 10⁸ m, what is the gravitational force between Earth and the Moon?",138,c,12,12,12,13,6,2,A,4,4,4,4,1,1,1,1,0,0,0,1,0,0,0,0
+Set A,191,The Moon has mass 7.35 × 10²² kg and radius 1.74 × 10⁶ m. What is g at its surface?,83,c,8,8,8,9,7,3,B,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,192,Mars has mass 6.42 × 10²³ kg and radius 3.39 × 10⁶ m. What is g at its surface?,79,c,8,8,8,8,0,0,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,193,The direction of the gravitational field vector near a planet points:,69,t,20,31,31,26,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,194,Two objects with masses m and 4m attract each other. Which statement is correct about their accelerations?,106,c,14,41,42,40,2,2,D,0,2,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,195,What is the weight of a 75 kg astronaut at a distance of 1.2 × 10⁷ m from Earth's center?,89,c,5,5,5,4,3,3,A,3,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,196,Two satellites at the same distance from Earth have masses m and 3m. What is the ratio of their accelerations due to Earth's gravity (3m satellite : m satellite)?,162,c,1,3,1,1,4,0,D,1,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,197,"Two masses attract each other with force F when 6.0 m apart. To make the force F/9, the distance must be changed to:",116,c,4,4,4,4,5,1,A,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,198,A 2.0 kg object is at a distance of 4R from Earth's center (R = Earth's radius). What gravitational force does Earth exert on it?,129,c,5,5,5,6,6,2,B,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set A,199,A person can exert a maximum upward force of 600 N. What is the greatest mass they can lift on the Moon (g = 1.62 m/s²)?,120,c,5,6,7,6,7,3,D,2,3,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set A,200,A 10 kg object moves from Earth's surface to a point 2R from Earth's center. Which statement is correct?,104,c,43,38,55,58,0,0,C,0,0,2,0,0,0,0,0,1,0,1,1,0,0,0,0
+Set B,1,The moment (torque) of a force about a pivot is defined as:,59,t,25,45,12,19,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,2,The SI unit of torque is:,25,t,3,3,3,6,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,3,A 20 N force acts perpendicular to a lever at a distance of 0.50 m from the pivot. The moment is:,97,c,6,6,7,6,3,3,A,2,2,2,2,0,0,1,0,0,0,0,0,0,0,0,0
+Set B,4,A mechanic pushes perpendicular to a 0.30 m wrench with 50 N. The torque on the bolt is:,88,c,7,7,7,6,4,0,D,3,2,3,2,0,1,0,0,0,0,0,0,0,0,0,0
+Set B,5,A torque of 60 N·m is needed to turn a nut. What perpendicular force is required at the end of a 0.40 m wrench?,111,c,4,5,4,5,5,1,D,2,3,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,6,"If the same force is applied twice as far from the pivot, the torque:",69,t,9,14,7,10,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,7,A force whose line of action passes directly through the pivot produces a torque that is:,89,t,7,19,4,14,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,8,A 40 N force is applied to a 0.50 m wrench handle at an angle of 30° to the handle. The torque about the bolt is:,113,c,6,8,6,5,0,0,C,2,3,2,1,0,1,0,0,0,0,0,0,0,0,0,0
+Set B,9,Which condition is required for an object to be in rotational equilibrium?,74,t,27,38,28,44,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,10,A 300 N child sits 2.0 m from the pivot of a seesaw. Where must a 400 N child sit on the other side to balance it?,114,c,5,5,5,6,2,2,B,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,11,A uniform 4.0 m board is pivoted at its center. A 50 N weight hangs from the left end. What weight hung from the right end balances the board?,142,c,4,5,4,5,3,3,C,2,3,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,12,At which mark is the center of mass of a uniform 1.0 m stick?,61,c,5,5,5,6,4,0,B,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,13,A 2 kg mass is at x = 0 and a 6 kg mass is at x = 4 m. The center of mass is at:,80,c,5,5,5,5,5,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,14,Which statement about the center of mass is correct?,52,t,49,45,32,58,6,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Set B,15,"By common convention, a torque that tends to rotate an object counterclockwise is considered:",93,t,8,8,4,29,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,16,A crowbar has its pivot 0.10 m from a 900 N load. The effort is applied 0.90 m from the pivot. What effort force lifts the load (ignoring the bar's weight)?,156,c,4,5,5,6,0,0,B,2,3,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,17,A lever has an effort arm of 1.2 m and a load arm of 0.30 m. Its ideal mechanical advantage is:,95,c,1,4,3,4,1,1,A,1,3,2,3,0,1,1,1,0,0,0,0,0,0,0,0
+Set B,18,Which statement is true of an ideal lever?,42,t,38,59,49,17,2,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,19,Why are door handles placed far from the hinges?,48,t,28,25,43,61,3,3,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,20,"A uniform 6.0 m beam weighing 200 N rests on two supports, one at each end. The force exerted by each support is:",113,c,5,4,5,5,4,0,D,3,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,21,A uniform 4.0 m beam weighing 80 N rests on supports at each end. A 120 N load sits 1.0 m from the left end. The force from the right support is:,145,c,4,5,5,5,5,1,A,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,22,A uniform meter stick balances on a pivot at the 25 cm mark when a 3.0 N weight hangs from the 0 cm end. The weight of the stick is:,132,c,5,5,5,6,6,2,C,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,23,A 10 N force acts counterclockwise at 2.0 m from a pivot and a 5.0 N force acts clockwise at 3.0 m. The net torque is:,118,c,23,15,22,1,7,3,C,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,24,Two equal and opposite forces act on a rod along parallel lines of action that are separated. The net force and net torque are:,127,t,9,34,34,12,0,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0
+Set B,25,Two opposite 15 N forces act on a wheel along parallel lines 0.40 m apart (a couple). The net torque is:,104,c,1,5,6,6,1,1,B,1,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,26,For a rigid object in static equilibrium:,41,t,38,31,32,35,2,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,27,A uniform ladder leans against a frictionless wall. What prevents the ladder from sliding along the floor?,106,t,28,24,25,48,3,3,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,28,A tall cabinet begins to tip over when the vertical line through its center of mass falls:,90,t,25,15,26,16,4,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,29,Which change most increases the stability of a race car against tipping?,72,t,26,56,25,25,5,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,30,A uniform horizontal sign of mass 10 kg and length 2.0 m is hinged at one end. The torque of its weight about the hinge is:,123,c,7,7,6,8,6,2,B,3,3,2,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,31,A 5.0 kg mass hangs from the end of a 1.5 m massless horizontal rod pivoted at the other end. The torque of the mass about the pivot is:,136,c,7,6,6,7,7,3,C,2,2,2,3,1,0,0,0,0,0,0,0,0,0,0,0
+Set B,32,A uniform 3.0 m beam weighing 90 N is hinged to a wall and held horizontal by a vertical cable at the far end. The cable tension is:,132,c,4,4,4,5,0,0,B,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,33,"In the situation of Question 32, the vertical force exerted by the hinge on the beam is:",88,c,1,4,5,4,1,1,D,1,2,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,34,A 3.0 kg mass hangs 0.40 m to the left of a pivot on a massless rod. Where must a 2.0 kg mass hang on the right to balance it?,126,c,6,6,6,6,2,2,B,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,35,A 12 N weight hangs 15 cm to the right of a pivot. What force applied 5.0 cm to the left of the pivot (pushing down) balances it?,129,c,5,4,4,5,3,3,C,2,2,2,2,1,0,0,1,0,0,0,0,0,0,0,0
+Set B,36,A wheelbarrow carries a 400 N load 0.50 m from the wheel axle. The handles are 1.5 m from the axle. The lifting force at the handles is about:,142,c,5,6,5,5,4,0,A,3,4,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,37,Which action does NOT change the torque of a given force about a pivot?,71,t,41,54,37,65,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,38,"For a fixed force and fixed distance from the pivot, the torque is greatest when the angle between the force and the lever arm is:",130,t,2,3,3,4,6,2,C,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,39,A 50 N force pulls at 30° to a 2.0 m rod at its end (angle measured from the rod). The torque about the other end is:,117,c,6,8,7,6,7,3,A,2,3,3,2,0,1,0,0,0,0,0,0,0,0,0,0
+Set B,40,"A 40 N force acts at 60° to a 0.50 m rod (angle from the rod), at the rod's end. The torque about the other end is about:",121,c,6,8,6,7,0,0,B,2,3,2,2,0,1,0,1,0,0,0,0,0,0,0,0
+Set B,41,"Masses of 1 kg, 2 kg, and 3 kg are at x = 0, 3 m, and 6 m. The center of mass is at:",84,c,5,5,5,5,1,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,42,"Masses 2 kg at (0, 0), 2 kg at (4 m, 0), and 4 kg at (0, 6 m). The center of mass is at:",88,c,6,6,6,6,2,2,D,2,2,2,2,0,0,0,0,0,0,0,0,3,3,3,3
+Set B,43,"In a uniform gravitational field, an object's center of gravity:",64,t,33,33,34,15,3,3,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,44,A spinning wrench is thrown through the air. Its center of mass follows:,72,t,15,35,13,15,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set B,45,A 100 g mass sits at the 20 cm mark and a 300 g mass at the 80 cm mark of a very light meter stick. The balance point is at:,124,c,5,5,5,5,5,1,D,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,46,A uniform 2.0 m board weighing 60 N is pivoted 0.40 m from its left end. What weight hung at the left end balances it?,118,c,4,4,4,5,6,2,C,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,47,"If the net torque on a rigid object is zero, the object must have:",66,t,13,26,25,11,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,48,"When solving a static equilibrium problem, torques may be calculated about:",75,t,23,57,14,17,0,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set B,49,A 25 kg child sits at the end of a 5.0 m seesaw pivoted at its center. Where must a 50 kg child sit to balance?,111,c,21,20,21,20,1,1,A,3,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,50,An 80 N force acts perpendicular to a door 0.90 m from the hinge. Hinge friction supplies a 12 N·m opposing torque. The net torque is:,134,c,6,6,6,6,2,2,C,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,51,The normal force on an object resting on a surface is directed:,63,t,23,29,42,24,3,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Set B,52,A 5.0 kg block rests on a level table. The normal force is:,59,c,3,3,4,4,4,0,D,1,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,53,The same 5.0 kg block is pushed straight down with an additional 20 N force. The normal force is:,97,c,4,4,4,4,5,1,A,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,54,The 5.0 kg block is instead pulled straight up with a 20 N force (it stays on the table). The normal force is:,110,c,4,4,4,4,6,2,C,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,55,A 20 kg box is pulled by a 100 N rope angled 30° above the horizontal. The normal force from the floor is:,106,c,5,5,5,4,7,3,B,3,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,56,A 60 kg person stands on a scale in an elevator accelerating upward at 2 m/s². The scale reads:,95,c,5,5,5,5,0,0,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,57,Which statement about static friction is correct?,49,t,20,43,34,34,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,58,A 10 kg box slides on a floor with μₖ = 0.30. The kinetic friction force is:,76,c,4,3,5,5,2,2,A,2,1,2,3,0,0,1,0,0,0,0,0,0,0,0,0
+Set B,59,A 20 kg crate rests on a floor with μₛ = 0.50. The minimum horizontal force to start it moving is:,98,c,5,5,4,4,3,3,B,3,3,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,60,A 10 kg block (μₛ = 0.50) is pushed horizontally with 40 N and does not move. The friction force on it is:,106,c,4,3,4,3,4,0,C,2,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,61,The 10 kg block now has μₖ = 0.30 and is pushed with 60 N horizontally. Its acceleration is:,92,c,6,6,6,8,5,1,B,1,1,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,62,"In the simple model, friction between two surfaces depends on:",62,t,22,24,16,47,6,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,63,The coefficient of friction has units of:,41,t,26,1,4,3,7,3,A,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0
+Set B,64,A 2.0 kg book slides at constant velocity across a table when pushed horizontally with 6.0 N. The coefficient of kinetic friction is:,133,c,4,4,4,3,0,0,B,3,3,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,65,"On a dry road with μ = 0.80, the maximum braking deceleration of a car (no skid control) is about:",98,c,8,6,7,9,1,1,B,2,1,2,3,1,0,0,1,0,0,0,0,0,0,0,0
+Set B,66,A 1000 kg car and a 2000 kg car brake with locked wheels on the same road. Compare their decelerations:,103,c,35,35,17,34,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,67,A block of mass m sits on a frictionless incline of angle θ. The component of its weight parallel to the incline is:,116,t,8,8,2,8,3,3,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,68,The normal force on a block of mass m at rest on an incline of angle θ (no other forces) is:,92,t,8,8,2,8,4,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,69,A 10 kg block slides down a frictionless 30° incline. Its acceleration is:,74,c,7,8,6,8,5,1,C,2,2,1,2,0,1,0,1,0,0,0,0,0,0,0,0
+Set B,70,The normal force on that 10 kg block on the 30° incline is about:,65,c,4,5,4,4,6,2,D,2,3,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,71,A 20 kg block sits on a 37° incline. The component of its weight along the incline is:,86,c,5,5,5,5,7,3,A,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,72,A 4.0 kg block remains at rest on a rough 30° incline. The static friction force on it is:,90,c,4,6,4,4,0,0,C,2,3,2,2,0,1,0,0,0,0,0,0,0,0,0,0
+Set B,73,A block just begins to slide when a board is tilted to 30°. The coefficient of static friction is about:,104,c,4,4,4,4,1,1,C,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,74,A block slides down a 37° incline with μₖ = 0.25. Its acceleration is:,70,c,6,6,6,6,2,2,A,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,75,"As the angle of a frictionless incline increases from 0° to 90°, the normal force on a block:",93,c,9,14,17,25,3,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Set B,76,A 5.0 kg block is held at rest on a frictionless 30° incline by a force parallel to the incline. That force is:,111,c,4,4,3,4,4,0,D,2,2,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,77,"A 10 kg block is pushed up a 37° incline at constant speed by a force parallel to the incline. If μₖ = 0.50, the force is:",122,c,4,5,4,5,5,1,B,2,3,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,78,A 10 kg bucket is lifted at constant velocity by a rope. The tension is:,72,c,5,3,4,5,6,2,A,3,1,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,79,The same bucket accelerates upward at 2.0 m/s². The tension is:,63,c,4,5,5,4,7,3,C,2,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,80,The bucket accelerates downward at 3.0 m/s². The tension is:,60,c,5,4,4,5,0,0,B,3,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,81,"In an Atwood machine, a 3.0 kg mass and a 1.0 kg mass hang over a light, frictionless pulley. The acceleration is:",114,c,7,7,8,6,1,1,D,2,2,2,1,0,0,1,0,0,0,0,0,0,0,0,0
+Set B,82,The tension in the string of the Atwood machine in Question 81 is:,66,c,4,4,4,4,2,2,A,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,83,A 2.0 kg block and a 3.0 kg block touch on a frictionless table. A 10 N force pushes the 2.0 kg block toward the 3.0 kg block. The contact force on the 3.0 kg block is:,168,c,4,3,3,3,3,3,C,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,84,A 4.0 kg block is pulled by a 20 N horizontal force on a frictionless table. A string connects it to a trailing 1.0 kg block. The string tension is:,148,c,3,3,4,4,4,0,A,1,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,85,A 4.0 kg block on a frictionless table is connected over a pulley to a 1.0 kg hanging mass. The acceleration is:,112,c,7,8,6,6,5,1,C,2,2,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Set B,86,What is the tension in the string in the setup of Question 85?,62,c,4,3,3,4,6,2,B,2,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,87,"In the setup of Question 85, friction with μₖ = 0.10 now acts between the 4.0 kg block and the table. The acceleration is:",122,c,8,8,8,8,7,3,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,88,A free-body diagram of a book at rest on a table shows:,55,t,25,54,59,21,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,1,2,1,0
+Set B,89,A block slides down a rough incline. Which set of forces acts on the block?,75,t,45,70,28,43,1,1,D,0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,2
+Set B,90,"A ball is moving upward after leaving a thrower's hand. Neglecting air resistance, the force(s) acting on it are:",113,t,12,41,41,9,2,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,91,A skydiver reaches terminal velocity because:,45,t,27,47,27,18,3,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,92,A 70 kg person rides an elevator moving upward at a constant 3 m/s. The scale reads:,84,c,5,3,5,5,4,0,A,3,1,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,93,The elevator accelerates downward at 2 m/s². The 70 kg person's scale reads:,76,c,5,5,5,5,5,1,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,94,"A 100 N weight hangs at rest from two ropes, each making 30° with the horizontal. The tension in each rope is:",110,c,4,5,5,4,6,2,B,2,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,95,"A 160 N sign hangs from two cables, each making 53° with the horizontal. The tension in each cable is:",102,c,4,5,5,5,7,3,C,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,96,A horizontal rope pulls a 50 kg crate at constant velocity on a floor with μₖ = 0.40. The tension is:,101,c,5,5,4,5,0,0,A,3,3,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,97,The same rope now accelerates the 50 kg crate at 2.0 m/s². The tension is:,74,c,5,5,5,5,1,1,D,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,98,"A box rests on the bed of a truck. As the truck speeds up forward and the box does not slip, the friction force on the box points:",130,t,8,7,25,24,2,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Set B,99,The box has μₛ = 0.40 with the truck bed. The maximum acceleration of the truck without the box slipping is:,108,c,8,8,8,7,3,3,C,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set B,100,"For most pairs of surfaces, μₖ is:",34,t,15,12,19,15,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,101,A book rests on a level table and nothing pushes it sideways. The friction force on it is:,90,t,3,3,4,19,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,102,A 2.0 kg block is pressed against a vertical wall by a 50 N horizontal force (μₛ = 0.50). Which is correct?,107,c,32,34,34,32,6,2,B,2,2,2,2,0,0,0,0,0,0,0,0,1,1,1,1
+Set B,103,"A 10 kg block is pushed by a 50 N force directed 37° below the horizontal. If μₖ = 0.20, its acceleration is:",109,c,8,8,8,8,7,3,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,104,The direction of the kinetic friction force on a sliding object is:,67,t,22,28,31,55,0,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,105,A 6.0 kg block is held at rest on a frictionless 30° incline by a rope parallel to the incline. The tension is:,111,c,4,4,4,4,1,1,C,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,106,A 70 kg skier slides down a 30° slope at constant velocity. The friction force on the skier is:,95,c,5,5,5,5,2,2,D,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,107,"A crate is pushed at constant speed across a rough floor. If the crate's mass is doubled (same floor), the pushing force needed to keep it moving at constant speed:",164,t,14,7,10,9,3,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,108,"In the simple friction model, doubling the contact area (same normal force) makes the friction force:",101,t,6,5,19,12,4,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,109,A 12 N horizontal force pulls a 3.0 kg block across a table with μₖ = 0.20. The acceleration is:,96,c,6,6,6,6,5,1,D,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,110,Which incline angle gives the largest component of weight parallel to the incline?,82,t,3,3,3,3,6,2,D,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,111,Newton's first law states that:,31,t,32,115,36,27,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,112,Which quantity is a measure of an object's inertia?,51,t,6,8,4,5,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,113,Passengers lurch forward when a bus brakes suddenly. The best explanation is:,77,t,27,26,26,13,1,1,D,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Set B,114,An object moves at constant velocity. The net force on it is:,61,t,4,19,26,10,2,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,115,"If the net force on an object of fixed mass is doubled, its acceleration:",73,t,14,7,12,9,3,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,116,"If the mass of an object is doubled while the net force stays the same, its acceleration is:",92,t,6,7,8,10,4,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,117,What net force accelerates a 12 kg object at 3.0 m/s²?,54,c,3,4,4,6,5,1,C,1,2,2,3,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,118,A net force of 50 N gives an object an acceleration of 5.0 m/s². Its mass is:,77,c,6,5,6,5,6,2,B,3,2,2,2,0,0,1,0,0,0,0,0,0,0,0,0
+Set B,119,A 2.0 kg object speeds up uniformly from rest to 12 m/s in 3.0 s. The net force is:,83,c,4,3,4,3,7,3,D,2,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,120,A 10 kg object is acted on by forces of 30 N east and 40 N north (no others). Its acceleration has magnitude:,109,c,8,8,8,8,0,0,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,121,A 5.0 kg block is pulled right with 25 N while friction pushes left with 10 N. The acceleration is:,99,c,6,6,6,6,1,1,A,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,122,The two forces in a Newton's third-law pair act on:,51,t,15,17,14,28,2,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,123,A horse pulls a cart forward. Compare the force of the horse on the cart with the force of the cart on the horse:,113,t,27,26,44,28,3,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Set B,124,"A heavy truck collides with a small bicycle. During the collision, the force of the bicycle on the truck is:",108,t,45,44,37,59,4,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,125,A book rests on a table. Which force is the third-law partner of the Earth's gravitational pull on the book?,108,t,41,42,30,23,5,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,126,A rocket accelerates upward in space because:,45,t,41,29,76,18,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,127,"When you walk forward, the force that propels you is:",53,t,63,30,7,34,7,3,A,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Set B,128,"An 80 kg astronaut pushes on a 8000 kg spacecraft with 100 N (both initially at rest, far from other bodies). Compare the accelerations:",136,c,17,35,36,34,0,0,B,0,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,129,Two skaters push off each other. The 50 kg skater accelerates at 3.0 m/s². The 75 kg skater's acceleration is:,110,c,8,8,8,8,1,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,130,An object moves at constant velocity under two forces. One is 15 N east. The other is:,86,c,9,3,9,9,2,2,D,2,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,131,A spacecraft far from any planet shuts off its engines. It will:,64,t,19,12,29,8,3,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,132,Which statement is FALSE?,25,t,28,59,40,82,4,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,133,What net force accelerates a 1500 kg car from rest to 20 m/s in 10 s?,69,c,5,6,8,6,5,1,D,3,4,5,4,0,0,0,0,0,0,0,0,0,0,1,0
+Set B,134,A 1000 kg car traveling at 20 m/s is brought to rest uniformly in 5.0 s. The average net force is:,98,c,6,5,8,6,6,2,A,4,3,5,4,0,0,0,0,0,0,0,0,0,0,1,0
+Set B,135,The acceleration of an object is always in the same direction as its:,69,t,8,12,9,6,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,136,Two objects of different masses are dropped together in a vacuum. They:,71,t,39,39,21,47,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,137,A 0.15 kg baseball is accelerated from rest to 30 m/s in 0.010 s. The average force on it is:,93,c,5,4,5,6,1,1,C,2,2,3,4,1,0,0,0,0,0,0,0,0,0,0,0
+Set B,138,A scale in an elevator reads less than the person's true weight. The elevator's acceleration must be:,101,t,6,4,15,8,2,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,139,A net force F gives a mass m an acceleration of 6 m/s². The same force on a mass 3m gives an acceleration of:,109,c,7,6,6,8,3,3,B,2,1,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,140,A 5.0 kg cart is pulled with 10 N east and 4 N west. Its acceleration is:,73,c,13,13,13,13,4,0,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,141,"A 3.0 kg block feels 10 N to the right, 4 N to the left, and 2 N of friction to the left. Its acceleration is:",110,c,9,9,8,8,5,1,B,3,3,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,142,A 2.0 kg cart collides with a 1.0 kg cart. The 1.0 kg cart feels a 6.0 N force. The magnitude of the 2.0 kg cart's acceleration is:,131,c,6,6,7,8,6,2,B,1,1,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,143,Which has more inertia: 1 kg of lead or 1 kg of feathers?,57,c,8,12,26,21,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,144,A 5.0 kg mass hangs from a rope in an elevator moving upward at a constant 3 m/s. The rope tension is:,102,c,4,4,4,4,0,0,D,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,145,A 10 kg box on the floor is pushed with 40 N to the right while friction pushes with 40 N to the left. The box:,111,c,24,40,23,26,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,146,Which statement about third-law force pairs is correct?,55,t,31,22,30,27,2,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,147,"A 70 kg person pushes off the ground, and the ground exerts a 1400 N upward force on them. Their upward acceleration is:",120,c,7,7,1,6,3,3,B,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,148,An 80 kg parachutist accelerates downward at 2.0 m/s². The drag force on the parachutist is:,92,c,5,5,5,5,4,0,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,149,"A 1000 kg rocket near Earth produces 15,000 N of upward thrust. Its acceleration is:",84,c,7,6,7,7,5,1,B,2,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,150,Which of Newton's laws best explains why seat belts are needed in a car?,72,t,13,14,13,32,6,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,151,"According to Newton's law of universal gravitation, the force between two masses is:",84,t,57,98,42,27,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,152,The SI units of the gravitational constant G are:,49,t,8,6,8,8,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+Set B,153,"If the distance between two masses is doubled, the gravitational force becomes:",79,t,13,20,14,19,1,1,B,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Set B,154,"If the distance between two masses is tripled, the gravitational force becomes:",79,t,18,18,18,20,2,2,C,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+Set B,155,"If both masses are doubled (same separation), the gravitational force:",70,t,7,14,9,10,3,3,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,156,"If the distance between two masses is cut in half, the force:",61,t,7,10,9,19,4,0,B,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Set B,157,Two 10 kg masses have centers 1.0 m apart. The gravitational force between them is:,83,c,13,14,13,13,5,1,A,5,5,5,5,1,1,1,1,1,1,1,1,0,0,0,0
+Set B,158,Masses of 1000 kg and 2000 kg are 2.0 m apart (centers). The gravitational force between them is about:,103,c,12,12,12,12,6,2,B,4,4,4,4,1,1,1,1,1,1,1,1,0,0,0,0
+Set B,159,The Earth (6.0 × 10²⁴ kg) and the Moon (7.3 × 10²² kg) are 3.8 × 10⁸ m apart. The gravitational force between them is about:,124,c,12,12,12,12,7,3,D,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,160,The Earth pulls on the Moon with force F. The Moon pulls on the Earth with a force of:,86,t,16,1,16,4,0,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,161,An astronaut travels from Earth to the Moon. Which of her properties changes?,77,t,13,15,24,7,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,162,A 50 kg person on Earth (g = 10 N/kg) has a weight of:,54,c,4,3,6,5,2,2,D,2,1,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,163,An object weighs 392 N where g = 9.8 N/kg. Its mass is:,55,c,5,4,7,6,3,3,A,2,1,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,164,The gravitational field strength g is measured in:,50,t,4,4,4,3,4,0,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,165,The gravitational field strength at a distance r from the center of a planet of mass M is:,90,t,4,6,5,5,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,166,"At a distance of 2 Earth radii from Earth's center (one radius above the surface), g is about (surface g = 10 N/kg):",116,c,7,6,8,9,6,2,C,2,1,2,3,0,0,1,1,0,0,0,0,0,0,0,0
+Set B,167,A 90 kg object is 3 Earth radii from Earth's center. Its weight there is (surface g = 10 N/kg):,95,c,5,5,5,4,7,3,A,3,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,168,On the Moon g = 1.6 N/kg. A 60 kg astronaut's weight there is:,62,c,5,4,5,4,0,0,D,3,2,2,2,0,0,1,0,0,0,0,0,0,0,0,0
+Set B,169,A planet has the same mass as Earth but twice the radius. Its surface g is (Earth's g = 10 N/kg):,97,c,7,6,7,8,1,1,D,2,1,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,170,A planet has twice Earth's mass and the same radius as Earth. Its surface g is:,79,t,7,6,7,7,2,2,A,2,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,171,A planet has 4 times Earth's mass and twice Earth's radius. Its surface g is:,77,c,7,7,7,6,3,3,C,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,172,Mars has mass 6.4 × 10²³ kg and radius 3.4 × 10⁶ m. Its surface g is about:,75,c,8,8,8,9,4,0,B,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,173,"Using g = 3.7 N/kg for Mars, an 80 kg person's weight there is about:",69,c,5,4,5,6,5,1,C,3,2,3,3,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,174,Astronauts in orbit appear weightless because:,46,t,32,49,29,43,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,175,"At the altitude of the International Space Station (about 400 km, roughly 6% of Earth's radius), gravitational field strength is about:",135,c,1,24,24,24,7,3,D,1,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,176,A 5.0 kg object is taken to Jupiter. Its mass there is:,55,c,6,6,5,4,0,0,A,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0,0
+Set B,177,In a vacuum all objects fall with the same acceleration near Earth because:,75,t,31,33,102,42,1,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Set B,178,"Two masses attract each other with 8.0 N. If one mass is doubled and the distance is tripled, the force becomes about:",118,c,5,6,5,5,2,2,C,2,3,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,179,Two spheres of 5.0 kg and 10 kg have centers 0.50 m apart. The gravitational force between them is about:,105,c,12,12,12,13,3,3,A,4,4,4,4,1,1,1,1,1,1,1,1,0,0,0,0
+Set B,180,The Earth pulls on a 70 kg person with 700 N. The person pulls on the Earth with a force of:,92,c,1,5,4,5,4,0,B,1,3,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set B,181,We do not notice the Earth accelerating toward us when we jump because:,71,t,59,82,27,35,5,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set B,182,"On the line between the Earth and the Moon, the point where their gravitational pulls on a small object cancel is:",114,t,15,19,18,15,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,183,Masses M and 4M are 10 m apart. At what distance from M (on the line between them) would a small test mass feel zero net gravitational force?,141,c,5,5,5,5,7,3,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,184,"A satellite weighs 1000 N on Earth's surface. Raised to a height of one Earth radius above the surface, its weight is:",118,c,5,5,6,5,0,0,B,3,3,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,185,"A person weighs 600 N on Earth (g = 10 N/kg). On a planet where g = 25 N/kg, the person's weight is:",100,c,6,5,5,6,1,1,A,4,3,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,186,The gravitational force between two masses is:,46,t,29,26,38,17,2,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,187,Which of the following does NOT affect the gravitational force between two objects?,83,t,50,28,23,29,3,3,A,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0
+Set B,188,"Using g = 9.8 N/kg and Earth's radius of 6.4 × 10⁶ m, the mass of the Earth is about:",85,c,13,13,13,13,4,0,B,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,189,The Moon has g = 1.6 N/kg at its surface and a radius of 1.74 × 10⁶ m. Its mass is about:,89,c,13,13,13,13,5,1,D,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,190,"An object weighs 120 N on Earth. If the Moon's g is about one-sixth of Earth's, its weight on the Moon is:",106,c,5,5,4,4,6,2,C,3,3,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,191,The direction of the gravitational field of a planet at a point in space is:,76,t,29,26,31,6,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,192,"Two identical planets exert a gravitational force F on each other. If each planet's mass is tripled and the distance between them is doubled, the force becomes:",160,t,6,6,6,6,0,0,C,2,2,2,2,0,0,0,0,0,0,0,0,2,2,2,2
+Set B,193,The Sun (2.0 × 10³⁰ kg) and the Earth (6.0 × 10²⁴ kg) are 1.5 × 10¹¹ m apart. The gravitational force between them is about:,124,c,12,12,12,12,1,1,A,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set B,194,At what height above Earth's surface (R = Earth's radius) is the gravitational force on an object one-ninth of its surface value?,129,t,1,2,2,2,2,2,B,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,195,An object weighs 480 N at Earth's surface. Its weight at a distance of 4 Earth radii from Earth's center is:,108,c,4,4,5,4,3,3,A,2,2,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,196,A 2.0 kg mass and an 8.0 kg mass are 4.0 m apart. The gravitational force on each mass is:,90,c,13,13,13,13,4,0,D,4,4,4,4,1,1,1,1,1,1,1,1,0,0,0,0
+Set B,197,A 10 kg object weighs 200 N on Planet X. The gravitational field strength there is:,83,c,8,7,8,9,5,1,B,2,2,3,3,1,0,0,1,0,0,0,0,0,0,0,0
+Set B,198,A graph of gravitational force versus separation distance for two fixed masses is:,82,t,35,35,67,17,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,199,The weight of an object of mass m at distance r from the center of a planet of mass M is given by:,98,t,5,6,5,5,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set B,200,An astronaut of mass 50 kg stands on a planet with M = 2.0 × 10²⁴ kg and R = 5.0 × 10⁶ m. Her weight is about:,110,c,5,5,5,4,0,0,B,3,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,1,"A force of magnitude F is applied at a distance r from a pivot, and the angle between the force and the line from the pivot to the point of application is θ. Which expression gives the magnitude of the torque?",209,t,8,8,3,11,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,2,Which of the following is a correct SI unit for torque?,55,t,1,3,6,3,2,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,3,A 20 N force is applied perpendicular to a lever at a point 0.30 m from the pivot. What is the magnitude of the torque?,119,c,9,7,6,6,3,3,B,4,2,2,2,1,1,0,0,0,0,0,0,0,0,0,0
+Set C,4,A wrench is 0.40 m long. A 50 N force is applied at the end of the wrench at 30° to the wrench's length. What is the torque about the bolt?,139,c,6,6,6,7,4,0,C,2,2,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set C,5,A force is applied to a rigid object so that its line of action passes directly through the pivot. The torque of this force about the pivot is,142,t,7,75,4,30,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,6,"To open a door with the least force, you should push",52,t,15,25,61,59,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+Set C,7,"For an extended object to be in complete static equilibrium, which conditions must be met?",90,t,51,51,67,62,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+Set C,8,A 40 kg child sits 2.0 m to the left of the pivot of a uniform seesaw. What mass must sit 2.5 m to the right of the pivot to balance the seesaw?,144,c,5,5,5,5,0,0,B,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,9,A massless beam is pivoted at its center. A 30 kg mass hangs 1.5 m to the left of the pivot. At what distance to the right of the pivot must a 45 kg mass hang to balance it?,173,c,6,6,5,6,1,1,C,3,3,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,10,A 2.0 kg mass is at x = 0 and a 6.0 kg mass is at x = 4.0 m. Where is the center of mass of the system?,103,c,9,9,9,9,2,2,D,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,11,Which statement about the center of mass is correct?,52,t,53,50,37,41,3,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set C,12,A uniform meter stick is balanced on a pivot at its 50 cm mark. A 200 g mass hangs from the 20 cm mark. At which mark must a 300 g mass hang to keep the stick balanced?,168,c,5,5,5,5,4,0,C,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,13,"A uniform 4.0 m board of mass 10 kg rests on two supports, one at each end. A 20 kg box sits 1.0 m from the left end. What force does the left support exert on the board?",170,c,5,5,5,5,5,1,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,14,A pivot is at the origin. A force directed in the +y direction is applied at a point on the +x axis. The torque tends to cause,126,t,18,25,11,28,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,15,A lever has a mechanical advantage greater than 1. Which statement is true?,75,c,70,87,51,56,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set C,16,A crowbar has an effort arm of 1.2 m and a load arm of 0.15 m. What force is needed at the effort end to lift an 800 N load?,124,c,5,5,6,4,0,0,A,3,3,4,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,17,"A wheelbarrow, in which the load sits between the wheel axle (pivot) and the handles (effort), is an example of",111,t,19,20,19,11,1,1,B,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+Set C,18,A uniform rod of mass M and length L is held horizontally and pivoted at one end. The torque due to gravity about the pivot has magnitude,137,t,3,5,5,4,2,2,B,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,19,A uniform horizontal beam of length 3.0 m and mass 12 kg is hinged to a wall. A cable attached to the free end makes a 30° angle above the horizontal. What is the tension in the cable?,184,c,4,5,5,5,3,3,B,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,20,A massless 2.0 m rod is pivoted at its center. A downward force of 8 N acts on the left end and a downward force of 5 N acts on the right end. What is the net torque about the pivot?,182,c,22,15,23,4,4,0,A,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,21,"Masses of 1 kg, 2 kg, and 3 kg are placed on a line at x = 0, x = 3 m, and x = 6 m, respectively. Where is the center of mass?",126,c,5,5,5,5,5,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,22,"Masses are placed at the following coordinates: 1 kg at (0, 0), 1 kg at (4 m, 0), and 2 kg at (0, 4 m). What are the coordinates of the center of mass?",151,c,10,10,10,10,6,2,A,2,2,2,2,0,0,0,0,0,0,0,0,3,3,3,3
+Set C,23,An object is stable against tipping as long as,46,t,58,49,41,44,7,3,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,24,"A uniform crate is 0.50 m wide and 1.0 m tall and rests on a rough incline that is slowly tilted. Assuming it does not slide, at approximately what angle will it begin to tip?",175,c,3,3,3,3,0,0,B,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,25,"A ""couple"" consists of two equal and opposite forces whose lines of action are different. A couple produces",107,t,34,37,37,40,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,26,A driver turns a steering wheel of diameter 0.40 m by applying a 15 N tangential force with each hand on opposite sides of the wheel. What is the net torque on the wheel?,170,c,7,7,6,4,2,2,B,2,2,2,0,1,1,0,0,0,0,0,0,0,0,0,0
+Set C,27,A uniform 6.0 m beam weighing 100 N rests on a support at its left end and a second support 4.0 m from the left end. What force does the second support exert on the beam?,170,c,4,4,4,5,3,3,C,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,28,A light 3.0 m plank is held by a bracket at x = 0 (which can push or pull) and rests on a support at x = 2.0 m. A 400 N load is placed at x = 3.0 m. What force does the support at x = 2.0 m exert on the plank?,209,c,5,5,5,5,4,0,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,29,A student pushes perpendicular to a door at a point 0.80 m from the hinge with a force of 25 N. What perpendicular force at a point 0.20 m from the hinge would produce the same torque?,184,c,5,4,4,5,5,1,D,2,2,2,3,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,30,The moment arm (lever arm) of a force about a pivot is,54,t,67,76,38,54,6,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,31,A uniform meter stick of mass 0.30 kg is pivoted at its 30 cm mark. What mass must be hung at the 0 cm mark to balance the stick?,129,c,7,7,7,7,7,3,B,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,32,"Two children of different masses sit on a uniform seesaw that is pivoted at its center. For the seesaw to balance, the heavier child should sit",143,t,45,42,41,21,0,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,33,A uniform horizontal 2.0 m beam of mass 8.0 kg is hinged at a wall and supported by a vertical rope at its far end. A 4.0 kg mass hangs from the far end. What is the tension in the rope?,186,c,4,4,4,5,1,1,C,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,34,"For the same beam in the previous question (8.0 kg uniform beam, 2.0 m long, vertical rope at the far end, 4.0 kg mass hanging from the far end), what vertical force does the hinge exert on the beam?",199,c,4,11,13,12,2,2,B,0,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,35,"A uniform 5.0 m ladder of mass 20 kg leans against a frictionless vertical wall. The base of the ladder is 3.0 m from the wall, so the top touches the wall 4.0 m above the ground. What is the friction force from the floor on the ladder?",236,c,4,4,5,5,3,3,B,2,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,36,A 1.0 kg ball and a 3.0 kg ball are connected by a light rod 2.0 m long. How far is the center of mass from the 1.0 kg ball?,124,c,6,5,5,6,4,0,C,3,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,37,"If you hold a uniform meter stick horizontally on your two index fingers and slowly slide your fingers toward each other, they will meet at",139,t,20,23,17,14,5,1,B,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,38,"When calculating the torque due to gravity on an extended object in a uniform gravitational field, the weight may be treated as acting at",137,t,53,9,18,33,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Set C,39,"In a rotational equilibrium problem, the torque equation",56,t,49,37,29,40,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,40,A 30 N force acts at the end of a 0.50 m rod at an angle of 60° to the rod. What is the torque about the other end of the rod?,126,c,7,6,6,6,0,0,B,2,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,41,"A bolt must be tightened with a torque of 100 N·m. Using a wrench 0.40 m long, what perpendicular force is needed?",114,c,4,5,5,5,1,1,C,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,42,A mechanic needs to apply 120 N·m of torque but can push with at most 300 N perpendicular to the wrench. What is the minimum wrench length?,139,c,6,6,6,5,2,2,B,3,3,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,43,A 1.0 m rod is pivoted at its left end. A 10 N force acts upward at 0.40 m from the pivot and a 20 N force acts downward at 0.80 m from the pivot. What is the net torque about the pivot?,186,c,16,23,16,15,3,3,A,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,44,"If an object is in rotational equilibrium, which statement must be true?",72,t,22,38,28,57,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,45,A uniform 2.0 m beam weighing 200 N is pivoted at a point 0.50 m from its left end. What downward force applied at the left end will keep the beam horizontal and balanced?,171,c,5,5,5,4,5,1,B,3,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,46,A baseball bat balances at a point closer to the thick barrel end than to the handle. This indicates that,105,t,45,42,54,29,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,47,Compare the torque about a pivot produced by a 10 N force applied perpendicular to a lever arm at 3.0 m with that of a 30 N force applied perpendicular at 1.0 m.,161,c,21,22,15,24,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,48,A uniform 1.0 kg rod 1.0 m long has a 1.0 kg point mass attached at one end. How far is the center of mass from the point mass?,127,c,6,6,6,6,0,0,A,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,49,A 2.0 kg mass hangs from the end of a massless horizontal rod 0.50 m long attached to a wall. What is the torque due to the mass about the wall?,144,c,7,7,6,6,1,1,C,2,2,2,2,1,1,0,0,0,0,0,0,0,0,0,0
+Set C,50,A 0.80 kg mass hangs from a rope wrapped around an axle of radius 0.10 m. What torque does the rope exert on the axle?,118,c,9,8,7,6,2,2,B,4,3,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set C,51,A 5.0 kg block rests on a horizontal table. What is the magnitude of the normal force on the block?,99,c,5,6,4,3,3,3,C,2,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0
+Set C,52,The normal force exerted by a surface on an object is always directed,69,t,23,28,33,17,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,53,A 10 kg box is on a level floor. A rope pulls on it with a 30 N force directed 30° above the horizontal. What is the normal force on the box?,141,c,4,4,5,5,5,1,B,2,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,54,A 10 kg box is on a level floor. A person pushes on it with a 30 N force directed 30° below the horizontal. What is the normal force on the box?,144,c,4,5,5,5,6,2,C,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,55,Which statement about static friction is correct?,49,t,37,68,44,44,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+Set C,56,A 20 kg box slides across a floor with a coefficient of kinetic friction of 0.30. What is the magnitude of the kinetic friction force?,134,c,3,4,4,5,0,0,C,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,57,A 20 kg box rests on a floor where μₛ = 0.50 and μₖ = 0.30. What is the minimum horizontal force that must be exceeded to start the box moving?,143,c,4,5,5,5,1,1,B,2,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,58,"A 20 kg box on a floor with μₛ = 0.50 is pushed horizontally with 80 N, and it does not move. What is the magnitude of the static friction force on the box?",156,c,3,4,4,5,2,2,C,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,59,A 10 kg block is pulled across a horizontal surface by a 50 N horizontal force. The coefficient of kinetic friction is 0.20. What is the block's acceleration?,158,c,8,8,8,8,3,3,A,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,60,A 4.0 kg block sits on a frictionless incline that makes a 30° angle with the horizontal. What is the component of the block's weight parallel to the incline?,158,c,4,4,4,4,4,0,B,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,61,"For the same 4.0 kg block on a 30° incline, what is the magnitude of the normal force?",86,c,4,4,4,4,5,1,C,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,62,A block slides down a frictionless incline of angle 30°. What is its acceleration?,82,c,8,8,7,8,6,2,A,2,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0
+Set C,63,A block slides down a 30° incline at constant speed. What is the coefficient of kinetic friction between the block and the incline?,131,c,4,4,4,4,7,3,C,3,3,3,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,64,"A block just begins to slide when an incline is tilted to an angle at which tan θ = 0.75. If this is the angle at which sliding begins, what is the block's coefficient of static friction, and what is the angle?",210,c,12,12,12,12,0,0,B,5,5,5,5,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,65,A block slides down a rough incline. Which set of forces acts on the block?,75,t,59,66,68,11,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,0
+Set C,66,A 3.0 kg mass hangs at rest from a rope. What is the tension in the rope?,73,c,5,4,4,4,2,2,C,2,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,67,A 3.0 kg mass hangs from a rope and accelerates upward at 2.0 m/s². What is the tension in the rope?,100,c,4,4,4,3,3,3,C,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,68,"A 2.0 kg block and a 3.0 kg block are connected by a light rope on a frictionless table. A 10 N horizontal force pulls the 3.0 kg block directly away from the 2.0 kg block, so the rope pulls the 2.0 kg block along. What is the tension in the rope?",247,c,5,5,5,4,4,0,B,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set C,69,"In an Atwood machine, a 2.0 kg mass and a 3.0 kg mass hang from opposite ends of a light rope over a frictionless pulley. What is the tension in the rope?",154,c,4,4,4,4,5,1,B,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,70,"A 50 kg sign hangs motionless from two cables, each making a 30° angle with the horizontal. What is the tension in each cable?",126,c,5,5,5,6,6,2,C,3,3,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,71,"A traffic light hangs from two symmetric cables. If the cables are pulled tighter so that they become more nearly horizontal, the tension in each cable",151,t,9,14,9,12,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,72,"A 50 kg sign hangs motionless from two symmetric cables, each making a 45° angle with the horizontal. What is the approximate tension in each cable?",148,c,5,5,5,5,0,0,B,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,73,Which forces should be drawn on a free-body diagram of an object?,65,t,49,49,58,32,1,1,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,74,A 4.0 kg block on a frictionless table is connected by a light rope over a frictionless pulley to a 1.0 kg block hanging off the edge. What is the acceleration of the blocks?,174,c,8,8,8,7,2,2,A,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set C,75,"In the same arrangement, the 4.0 kg block on the table now has a coefficient of kinetic friction of 0.25 with the table. Once the system is moving, what is its acceleration?",173,c,4,8,8,8,3,3,A,0,2,2,2,0,1,1,1,0,0,0,0,0,0,0,0
+Set C,76,A horizontal force of 40 N keeps an 8.0 kg crate sliding at constant speed on a level floor. What is the coefficient of kinetic friction?,137,c,4,4,4,3,4,0,C,3,3,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,77,"A car rounds a flat, level curve at constant speed. The force that provides the centripetal force is",100,t,7,16,42,23,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,78,A car rounds a flat curve of radius 40 m. The coefficient of static friction between tires and road is 0.50. What is the maximum speed at which the car can take the curve without skidding?,188,c,6,6,6,7,6,2,B,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,79,"For two dry solid surfaces sliding against each other, the kinetic friction force depends mainly on",99,t,38,47,22,32,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,80,A block slides down a rough incline at 37° above the horizontal with μₖ = 0.25. What is the acceleration of the block?,118,c,8,8,8,8,0,0,B,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,81,A 5.0 kg block is pushed up a frictionless 37° incline at constant speed by a force parallel to the incline. What is the magnitude of the force?,144,c,4,4,4,4,1,1,B,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,82,"The same 5.0 kg block is now pushed up a 37° incline at constant speed, parallel to the incline, where μₖ = 0.50. What force is needed?",135,c,4,4,4,4,2,2,A,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,83,A 10 kg block rests without sliding on a 37° incline. What is the magnitude of the static friction force on it?,111,c,4,5,4,4,3,3,D,2,3,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,84,A 60 kg person stands on a scale in an elevator that accelerates upward at 2.0 m/s². What does the scale read?,110,c,5,5,5,6,4,0,C,3,3,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,85,A 60 kg person stands on a scale in an elevator that is moving upward but slowing down at 2.0 m/s². What does the scale read?,125,c,5,5,5,3,5,1,A,3,3,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,86,The cable of an elevator breaks and the elevator and its passenger fall freely. The scale reading for the passenger (ignoring air resistance) is,144,t,11,12,4,13,6,2,C,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,87,"A 2.0 kg block rests on top of a 4.0 kg block. The coefficient of static friction between the blocks is 0.40, and the table under the 4.0 kg block is frictionless. What is the maximum horizontal force that can be applied to the bottom block without the top block slipping?",272,c,3,4,4,4,7,3,C,1,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,88,"In a tug-of-war, each of two teams pulls on opposite ends of a rope with 500 N of force, and the rope does not move. What is the tension in the rope?",149,c,3,5,6,5,0,0,B,1,3,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,89,A massless rope passes over a frictionless pulley with different masses hanging from each end. The tension in the rope is,121,t,39,22,4,32,1,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,90,A 2.0 kg block is pressed against a vertical wall by a horizontal force F. The coefficient of static friction between the block and wall is 0.50. What is the minimum F that keeps the block from sliding down?,207,c,4,4,4,4,2,2,C,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,91,A 100 N force is directed 37° above the horizontal. What is its horizontal component?,85,c,4,4,5,5,3,3,B,2,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,92,The coefficient of friction is,30,t,19,16,13,16,4,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,93,A 15 kg box on a level floor is pushed by a 120 N horizontal force. The coefficient of kinetic friction is 0.40. What is the box's acceleration?,144,c,8,8,8,8,5,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,94,A 1000 kg car traveling at 20 m/s locks its brakes on a level road. The coefficient of kinetic friction is 0.80. What distance does the car travel while stopping?,162,c,6,4,4,4,6,2,B,3,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,95,"If the initial speed of a car doubles, the skidding distance on the same road (same kinetic friction) will",106,t,6,6,9,15,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,96,"The maximum static friction force between a block and a surface is 40 N. If the normal force is doubled, the maximum static friction force becomes",146,c,4,4,4,5,0,0,C,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,97,A 30 N sphere hangs from a string and is held at rest by a horizontal force F so that the string makes a 37° angle with the vertical. What is F?,144,c,4,6,4,6,1,1,B,2,3,2,3,0,1,0,1,0,0,0,0,0,0,0,0
+Set C,98,"For the same 30 N sphere held by a string at 37° from the vertical by a horizontal force, what is the tension in the string?",124,c,6,4,6,4,2,2,C,3,2,3,2,1,0,1,0,0,0,0,0,0,0,0,0
+Set C,99,"As the angle of an incline increases (with the object remaining on the incline), the normal force on a block resting on it",122,t,9,9,14,21,3,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,100,A box rests on the bed of a truck. The truck accelerates forward and the box does not slip. The friction force on the box is directed,133,t,8,7,4,24,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,101,A hockey puck slides across frictionless ice with no other horizontal forces acting on it. Which statement describes its motion?,128,t,24,23,30,34,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,102,Which quantity is a measure of an object's inertia?,51,t,6,8,4,6,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,103,"When a car brakes suddenly, passengers lurch forward. This is best explained by",79,t,87,54,43,28,7,3,A,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+Set C,104,A net force of 12 N acts on a 3.0 kg object. What is the object's acceleration?,79,c,9,8,7,8,0,0,D,3,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0
+Set C,105,What net force is needed to give a 1500 kg car an acceleration of 2.0 m/s²?,75,c,5,6,6,8,1,1,C,3,4,4,5,0,0,0,0,0,0,0,0,0,0,0,1
+Set C,106,"If both the net force on an object and the object's mass are doubled, the acceleration",86,t,7,14,10,14,2,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,107,A book rests on a table. Which force is the Newton's-third-law partner of the Earth's gravitational force on the book?,118,t,43,41,34,35,3,3,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,108,"A bat hits a baseball. Compared with the magnitude of the force of the bat on the ball, the magnitude of the force of the ball on the bat is",140,t,7,7,5,4,4,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,109,"A heavy truck collides head-on with a small car. During the collision, the force the truck exerts on the car is",111,t,50,50,59,44,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,110,"In the collision described in the previous question, which vehicle experiences the greater magnitude of acceleration?",117,t,9,31,7,19,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,111,A force of 6 N directed east and a force of 8 N directed north act on an object. What is the magnitude of the net force?,120,c,3,4,4,4,7,3,D,1,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,112,"A 2.0 kg object on a frictionless surface experiences three horizontal forces: 10 N to the right, 4 N to the left, and 2 N to the left. What is its acceleration?",161,c,21,21,20,20,0,0,A,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set C,113,A crate moves across a floor at constant velocity while a worker pushes it horizontally with 100 N. What is the magnitude of the friction force on the crate?,157,c,5,3,15,15,1,1,A,3,1,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,114,A 2.0 kg cart on a frictionless track starts from rest and is acted on by a constant net force of 6.0 N for 4.0 s. What is its speed at the end of that time?,157,c,7,6,6,6,2,2,C,2,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,115,A 2.0 kg cart on a frictionless track starts from rest and is acted on by a constant net force of 6.0 N for 4.0 s. How far does it travel in that time?,151,c,4,4,4,5,3,3,B,2,2,2,2,0,0,0,1,0,0,0,0,0,0,0,0
+Set C,116,"A ball is thrown straight up. At the very top of its flight, and ignoring air resistance, the net force on the ball is",118,t,4,20,18,23,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,117,A rocket accelerates forward by expelling exhaust gases backward. The force that pushes the rocket forward is exerted by,120,t,31,42,10,7,5,1,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,118,A person walks forward by pushing backward on the ground. The force that propels the person forward is,102,t,37,32,7,46,6,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,119,"A horse pulls a cart, and the cart pulls back on the horse with an equal and opposite force. Why can the cart still accelerate?",127,t,50,51,81,27,7,3,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Set C,120,The net force on an object is zero. Which statement must be true?,65,t,22,21,34,33,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,121,A 0.50 kg ball moving at 10 m/s hits a wall and stops in 0.010 s. What is the magnitude of the average force exerted by the wall on the ball?,141,c,3,5,4,6,1,1,B,1,3,2,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,122,A net force of 20 N acts on a 5.0 kg object that is initially moving at 3.0 m/s in the direction of the force. What is its speed after 2.0 s?,141,c,7,6,6,6,2,2,B,2,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,123,"A 2.0 kg block and a 4.0 kg block touch each other on a frictionless horizontal surface. A 12 N horizontal force pushes on the 2.0 kg block, which pushes on the 4.0 kg block. What force does the 2.0 kg block exert on the 4.0 kg block?",234,c,5,5,5,4,3,3,C,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set C,124,"A 2000 kg rocket has an upward thrust of 30,000 N near Earth's surface. What is its initial acceleration?",105,c,8,7,7,7,4,0,A,2,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0
+Set C,125,An 80 kg skydiver falls at constant terminal velocity. What is the magnitude of the air resistance force on the skydiver?,121,c,3,4,5,15,5,1,C,1,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,126,"After a skydiver jumps from a plane, but before reaching terminal velocity, the skydiver's acceleration",103,t,26,9,29,7,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,127,A person pushes on a wall with 50 N of force. The wall pushes on the person with,80,c,3,4,30,31,7,3,C,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,128,"Skater A (60 kg) and skater B (40 kg) are at rest on frictionless ice. A pushes B, and they move apart. Compared with A's acceleration, B's acceleration has what magnitude?",172,c,12,20,20,16,0,0,C,0,2,2,0,0,1,1,0,0,0,0,0,0,0,0,0
+Set C,129,An object moves in a circle at constant speed. The net force on the object is directed,86,t,21,20,4,31,1,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,130,"One end of a spring scale is attached to a wall, and a person pulls the other end with a 20 N force. What does the scale read?",126,c,4,3,4,4,2,2,A,2,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,131,"The same net force is applied separately to a 10 kg box and to a 20 kg box. Compared with the acceleration of the 20 kg box, the acceleration of the 10 kg box is",161,c,14,13,8,19,3,3,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,132,A 4.0 kg object has a constant acceleration of 3.0 m/s². What is the net force acting on it?,92,c,4,5,6,5,4,0,A,2,2,3,2,0,1,1,1,0,0,0,0,0,0,0,0
+Set C,133,One newton is equivalent to,27,t,8,9,10,8,5,1,B,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,134,"A 2000 kg SUV pulls a 500 kg trailer along a level, frictionless road, and both accelerate forward at 1.5 m/s². What is the tension in the hitch connecting them?",161,c,5,6,6,6,6,2,A,3,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,135,"For the SUV and trailer in the previous question (SUV 2000 kg, trailer 500 kg, acceleration 1.5 m/s²), what is the net force acting on the SUV alone?",149,c,6,6,5,6,7,3,A,4,4,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,136,"An apple falls toward the Earth. The apple pulls up on the Earth with a force equal to the force the Earth exerts on the apple, yet the Earth's acceleration is imperceptible because",181,t,38,23,46,54,0,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,137,"A person pushes on a heavy crate, but the crate does not move. Which force is the third-law partner of the person's push on the crate?",134,t,31,18,30,44,1,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,138,A passenger in a bus that turns sharply to the left feels pushed to the right. The best explanation is that,107,t,58,103,40,56,2,2,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,139,A net force F gives a mass m an acceleration a. What acceleration does the same net force give a mass 3m?,105,c,3,2,1,2,3,3,A,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,140,"A 10 kg object has zero acceleration while acted upon by three forces: F₁ = 20 N east, F₂ = 30 N north, and an unknown F₃. What is the magnitude of F₃?",151,c,4,4,4,4,4,0,B,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,141,A 5.0 kg mass and a 3.0 kg mass hang from opposite ends of a light rope that passes over a frictionless pulley. What is the magnitude of the acceleration of the masses?,168,c,9,8,8,8,5,1,B,3,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,142,An 800 kg elevator moves upward at constant velocity. What is the tension in the supporting cable?,98,c,3,16,6,16,6,2,C,1,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,143,An 800 kg elevator accelerates downward at 2.0 m/s². What is the tension in the supporting cable?,97,c,6,6,6,6,7,3,A,4,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,144,A 5.0 kg object on a frictionless surface is pulled by a 30 N force toward the east and a 40 N force toward the north. What is the magnitude of its acceleration?,161,c,8,7,7,8,0,0,C,2,2,2,2,1,0,0,1,0,0,0,0,0,0,0,0
+Set C,145,A graph of acceleration (vertical axis) versus net force (horizontal axis) is made for a fixed mass. The slope of the line equals,129,t,8,1,6,10,1,1,C,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,146,Which of the following is NOT a force?,38,t,7,8,16,7,2,2,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,147,A 0.50 kg cart on a frictionless horizontal track is pulled by a string that passes over a pulley to a hanging 0.10 kg mass. What is the approximate acceleration of the cart?,174,c,8,8,8,7,3,3,A,2,2,2,2,1,1,1,0,0,0,0,0,0,0,0,0
+Set C,148,Newton's first law is strictly valid in,39,t,19,25,34,36,4,0,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,149,A 3.0 kg block rests on a table. A string attached to the block pulls straight up with 15 N. What is the normal force exerted by the table on the block?,152,c,3,4,4,4,5,1,B,1,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,150,Which pair of forces is a Newton's-third-law action–reaction pair?,66,t,68,56,61,47,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,151,Which expression gives the magnitude of the gravitational force between two point masses m₁ and m₂ separated by distance r?,123,t,10,11,16,9,7,3,B,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+Set C,152,"Two masses attract each other with a gravitational force F. If the distance between them is doubled, the force becomes",118,t,3,2,2,3,0,0,D,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,153,"Two masses attract each other with a gravitational force F. If both masses are doubled and the distance is unchanged, the force becomes",135,t,2,1,2,2,1,1,C,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,154,"Two masses attract each other with a gravitational force F. If one mass is doubled and the distance between them is tripled, the new force is",141,t,4,2,4,3,2,2,C,2,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,155,Two 1000 kg spheres have centers 1.0 m apart. What is the magnitude of the gravitational force between them?,108,c,13,14,13,13,3,3,A,5,5,5,5,1,1,1,1,1,1,1,1,0,0,0,0
+Set C,156,"Using Newton's law of universal gravitation, what is the approximate gravitational force of the Earth on a 70 kg person at the Earth's surface?",143,c,4,5,5,6,4,0,C,2,3,3,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,157,What is the gravitational field strength at a distance r from the center of a planet of mass M?,95,t,4,43,5,3,5,1,C,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set C,158,"Using the given values of G, Earth's mass, and Earth's radius, what is the gravitational field strength at Earth's surface?",123,t,8,8,7,8,6,2,A,2,2,2,2,1,1,0,1,0,0,0,0,0,0,0,0
+Set C,159,"If the surface gravitational field strength of Earth is 9.8 N/kg, what is the field strength at a height above the surface equal to one Earth radius (a distance of 2R_E from Earth's center)?",190,c,8,8,9,8,7,3,C,2,2,3,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,160,A person weighs 600 N at the Earth's surface. What would the person weigh at a height above the surface equal to one Earth radius?,130,c,5,5,4,5,0,0,D,3,3,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,161,"An astronaut has a mass of 80 kg on Earth. On the Moon, where g = 1.6 m/s², the astronaut's mass and weight are",111,c,15,15,15,15,1,1,C,5,5,5,5,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,162,"When an object is moved from the Earth to the Moon, which quantity changes?",75,t,8,28,10,31,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,163,An object weighs 120 N on a planet where the gravitational field strength is 4.0 N/kg. What is the object's mass?,113,c,5,5,5,6,3,3,A,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,164,A planet has twice the mass of Earth and twice the radius of Earth. What is the gravitational field strength at its surface?,124,t,9,8,8,8,4,0,C,3,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,165,A planet has one-fourth the mass of Earth and one-half the radius of Earth. What is the gravitational field strength at its surface?,132,t,9,8,8,9,5,1,C,3,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,166,A satellite of mass m moves in a circular orbit of radius r around a planet of mass M. Which expression gives its orbital speed?,128,t,4,7,7,6,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2
+Set C,167,"As the radius of a satellite's circular orbit around a planet increases, the satellite's orbital speed",102,t,9,14,20,9,7,3,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,168,Two satellites of different masses orbit the same planet in circular orbits of the same radius. Their orbital speeds are,120,t,38,38,5,4,0,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,169,"What is the approximate speed of a satellite in a circular orbit just above the Earth's surface? (Take g = 9.8 m/s² and R = 6.4 × 10⁶ m, and ignore air resistance.)",164,c,7,8,10,10,1,1,B,3,4,5,5,0,0,0,0,0,0,0,0,0,0,1,1
+Set C,170,"If the radius of a planet's circular orbit around a star is quadrupled, the orbital period is multiplied by",107,t,1,1,1,2,2,2,C,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,171,A planet orbits a star at a distance of 9 AU. A planet at 1 AU from the same star has a period of 1 year. What is the period of the 9 AU planet?,144,c,7,7,8,8,3,3,D,1,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,172,A geostationary satellite stays above the same point on Earth's equator. Its orbital period is,94,t,10,8,8,6,4,0,C,2,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,173,The centripetal force on a satellite in a circular orbit is provided by,71,t,11,17,14,7,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,174,Astronauts aboard the International Space Station appear weightless because,75,t,36,42,50,33,6,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,175,"The International Space Station orbits about 400 km above Earth's surface. Compared with the value at Earth's surface, the gravitational field strength there is about",166,c,4,3,3,3,7,3,C,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,176,The Earth exerts a gravitational force of magnitude F on the Moon. What is the magnitude of the gravitational force of the Moon on the Earth?,141,t,4,3,1,4,0,0,C,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,177,The Moon orbits the Earth in a nearly circular orbit of radius 3.84 × 10⁸ m. What is its approximate orbital speed?,115,c,7,8,8,8,1,1,B,3,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,178,The escape speed from a planet's surface depends on,51,t,31,23,33,29,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,179,"The Sun's mass is 2.0 × 10³⁰ kg, Earth's mass is 6.0 × 10²⁴ kg, and the average Earth–Sun distance is 1.5 × 10¹¹ m. What is the approximate gravitational force between them?",173,c,12,12,12,12,3,3,A,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,180,Earth orbits the Sun in an approximately circular orbit of radius 1.5 × 10¹¹ m with a period of 3.15 × 10⁷ s. What is Earth's approximate orbital speed?,152,c,13,13,13,13,4,0,C,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,181,"According to Kepler's first law, planets move in orbits that are",64,t,27,9,35,34,5,1,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,182,"A planet is in an elliptical orbit around a star. At its closest approach to the star, the planet's speed is",108,t,12,9,32,4,6,2,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,183,The gravitational force between two masses is,45,t,17,16,47,23,7,3,A,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,184,A graph of gravitational force versus separation distance between two fixed masses is best described as,103,t,35,35,33,17,0,0,C,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Set C,185,A mass 4M is at x = 0 and a mass M is at x = 3.0 m. A small test mass is placed between them at the point where the net gravitational force on it is zero. How far from the mass 4M is that point?,194,c,5,5,5,5,1,1,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,186,A small mass m is placed at the midpoint between two identical large masses M. The net gravitational force on m is,114,t,4,39,31,29,2,2,A,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2,0
+Set C,187,"Masses of 1.0 kg, 2.0 kg, and 3.0 kg lie on a line at x = 0, x = 1.0 m, and x = 3.0 m, respectively. What is the net gravitational force on the 2.0 kg mass?",156,c,36,36,36,4,3,3,B,6,6,6,0,1,1,1,0,1,1,1,0,0,0,0,0
+Set C,188,Which unit is equivalent to the newton per kilogram (N/kg)?,59,t,3,6,4,1,4,0,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,189,A satellite in a circular orbit is replaced by a satellite with twice the mass at the same orbital radius. The gravitational force on the satellite and the orbital speed are now,177,t,30,28,30,14,5,1,A,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0
+Set C,190,A moon orbits a planet of mass M in a circular orbit of radius r with period T. Which expression gives M?,105,t,13,12,13,7,6,2,C,1,1,1,1,0,0,0,0,0,0,0,0,2,2,2,0
+Set C,191,The moon Io orbits Jupiter at a radius of about 4.2 × 10⁸ m with a period of about 1.5 × 10⁵ s. What is the approximate mass of Jupiter?,136,c,13,13,13,13,7,3,A,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,192,A satellite weighs 900 N at the Earth's surface. What is the gravitational force on it when it is at a distance of 3R_E from the Earth's center?,144,c,5,5,5,5,0,0,C,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,193,The Moon has a mass of 7.3 × 10²² kg and a radius of 1.74 × 10⁶ m. What is the approximate gravitational field strength at its surface?,135,c,8,8,8,9,1,1,A,2,2,2,3,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,194,Which instrument would give the same measurement of an object's mass on both the Earth and the Moon?,100,t,36,16,56,13,2,2,C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,195,"What is the approximate radius, measured from Earth's center, of a circular orbit with a period of 24 hours? (Use GM_E = 4.0 × 10¹⁴ m³/s².)",139,c,11,11,11,12,3,3,A,4,4,4,4,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,196,"If the orbital radius of a satellite is increased by a factor of 4 (still circular), its orbital speed is multiplied by",119,c,1,3,3,1,4,0,C,1,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+Set C,197,Why does a satellite in a stable circular orbit not fall into the Earth?,72,t,33,126,24,44,5,1,B,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Set C,198,What is the approximate gravitational field strength at a height above the Earth's surface equal to half the Earth's radius? (Surface value: 9.8 N/kg.),151,c,8,8,8,8,6,2,C,2,2,2,2,1,1,1,1,0,0,0,0,0,0,0,0
+Set C,199,Two moons orbit the same planet in circular orbits. Moon 2's orbital radius is twice that of moon 1. What is the ratio of moon 2's period to moon 1's period?,157,c,1,1,4,4,7,3,D,1,1,3,3,0,0,1,1,0,0,0,0,0,0,0,0
+Set C,200,What are the SI units of the universal gravitational constant G?,64,t,6,8,6,8,0,0,D,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
