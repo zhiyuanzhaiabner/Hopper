@@ -142,7 +142,7 @@ hopper_v0/
       ```bash
       pip3 install pandas python-docx scikit-learn joblib
       ```
-   8. **installing libomp**
+   8. **Installing libomp**
       on macOS to run xgboost you need libom, first try installing it via brew:
       ```bash
       brew install libomp
