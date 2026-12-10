@@ -71,43 +71,7 @@ hopper_v0/
    pip3 install -r requirements.txt
    ```
   
-   ###Install and Upgrade pip
-   If you do not have pip installed, Use Python's built-in ensurepip module as recommended in the official pip documentation:
-   ```bash
-   python3 -m ensurepip --upgrade
-   ```
-   Once installed, update pip to its latest version:
-   ```bash
-   python3 -m pip install --upgrade pip
-   ```
-   (Note: If you have multiple Python versions installed—such as Python 3.12 alongside Python 3.14—target the specific version    directly, such as python3.12 -m ensurepip --upgrade.)
-
-   IF YOU DO NOT HAVE PYTHON, I CAN'T HELP YOU ON THAT ONE
-
-   ###FOR MACOS USERS ONLY
-   For macOS users and macOS users only, you need and must need to install libomp too so that xgboost can work properly. install it via    this command:
-   ```
-   brew install libomp
-   ```
-   it will require homebrew, if you do not have homebrew run this command on your mac:
-   ```
-   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-   ```
-   If it does not work or return an error run(*note it will require macports*):
-   ```
-   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-   ```
-   Alternatively, just utilize codex, antigravity or claude code or whatever you have with this prompt:
-   ```
-   install the following dependencies so that they are system wide accessible on my mac. If pip3 needs to be installed, install it to.
-   the dependencies I need are:
-   pandas
-   python-docx
-   scikit-learn
-   xgboost
-   joblib
-   ```
-
+   ## For more setup instructions for macOS look at the bottom
 ## Usage
 
 1. **Parse raw `.docx` exam files** into `Training_data/refined/claude_physics_dataset.csv`:
@@ -134,3 +98,85 @@ hopper_v0/
    ```bash
    .venv/bin/python scripts/take_exam.py
    ```
+
+
+
+## APPENDIX: INSTALLING TOOLS YOU NEED FOR SETUP(FOR MACOS)
+
+   1. **Installing command line developer tools
+      run this command, it will install command line developer tools(not the whole Xcode):
+      ```bash
+      xcode-select --install
+      ```
+   3. **Installing brew
+      run this command: 
+      ```
+      /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+      ```
+   4. **Installing python
+      run this command, DO NOT run it with sudo elavation:
+      ```bash
+      brew install python
+      ```
+      verify with
+      ```
+      python3 --version
+      ```
+   6. **Installing pip
+      pip should come with the python installer verify it by running:
+      ```
+      pip3 --version
+      ```
+      if pip is not there install it via:
+      ```
+      python3 -m ensurepip --upgrad
+      ```
+      Once installed, update pip to its latest version:
+      ```bash
+      python3 -m pip install --upgrade pip
+      ```
+      (Note: If you have multiple Python versions installed—such as Python 3.12 alongside Python 3.14—target the specific version       directly, such as python3.12 -m ensurepip --upgrade.)
+   7. ** Install all dependencies except xgboost
+      run this command, DO NOT use sudo elavation:
+      ```
+      pip3 install pandas python-docx scikit-learn joblib
+      ```
+   8. ** installing libomp
+      on macOS to run xgboost you need libom, first try installing it via brew:
+      ```
+      brew install libomp
+      ```
+      if it does not work, install macports(no letters will come out when you type your administrator password):
+      ```
+      sudo xcodebuild -license accept
+      ```
+      then download and build macports(same thing about sudo commands):
+      ```
+      curl -O https://distfiles.macports.org/MacPorts/MacPorts-2.12.7.tar.bz2
+      tar xf MacPorts-2.12.7.tar.bz2
+      cd MacPorts-2.12.7/
+      ./configure
+      make
+      sudo make install
+      ```
+      then update your shell path:
+      ```
+      echo 'export PATH="/opt/local/bin:/opt/local/sbin:$PATH"' >> ~/.zprofile
+      source ~/.zprofile
+      ```
+      *(Note: If you use Bash, replace ~/.zprofile with ~/.bash_profile in both commands.)*
+      after that, verify:
+      ```
+      sudo port -v selfupdate
+      port version
+      ```
+      and finally, remove the installer:
+      ```
+      cd .. && rm -rf MacPorts-2.12.7 MacPorts-2.12.7.tar.bz2
+      ```
+   9. Install Xgboost
+       you've gone a long way, now final step, run:
+      ```
+      pip3 install xgboost
+      ```
+      
