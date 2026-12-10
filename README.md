@@ -62,12 +62,51 @@ hopper_v0/
    python3 -m venv .venv
    source .venv/bin/activate
    ```
-
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-   *(macOS users: `xgboost` requires the OpenMP runtime `libomp.dylib`, e.g., via `brew install libomp`.)*
+   or on newer pip versions:
+   ```
+   pip3 install -r requirements.txt
+   ```
+  
+   ###Install and Upgrade pip
+   If you do not have pip installed, Use Python's built-in ensurepip module as recommended in the official pip documentation:
+   ```bash
+   python3 -m ensurepip --upgrade
+   ```
+   Once installed, update pip to its latest version:
+   ```bash
+   python3 -m pip install --upgrade pip
+   ```
+   (Note: If you have multiple Python versions installed—such as Python 3.12 alongside Python 3.14—target the specific version    directly, such as python3.12 -m ensurepip --upgrade.)
+
+   IF YOU DO NOT HAVE PYTHON, I CAN'T HELP YOU ON THAT ONE
+
+   ###FOR MACOS USERS ONLY
+   For macOS users and macOS users only, you need and must need to install libomp too so that xgboost can work properly. install it via    this command:
+   ```
+   brew install libomp
+   ```
+   it will require homebrew, if you do not have homebrew run this command on your mac:
+   ```
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   ```
+   If it does not work or return an error run(*note it will require macports*):
+   ```
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   ```
+   Alternatively, just utilize codex, antigravity or claude code or whatever you have with this prompt:
+   ```
+   install the following dependencies so that they are system wide accessible on my mac. If pip3 needs to be installed, install it to.
+   the dependencies I need are:
+   pandas
+   python-docx
+   scikit-learn
+   xgboost
+   joblib
+   ```
 
 ## Usage
 
