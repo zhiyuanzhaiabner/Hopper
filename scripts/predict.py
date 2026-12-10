@@ -34,13 +34,18 @@ BASELINES = {
     },
 }
 
-OPTION_SUBJECT_PATTERN = re.compile(r"\b(?:option|opt)\s+([a-dA-D])\b|\b([A-D])\b")
+OPTION_SUBJECT_PATTERN = re.compile(
+    r"\b(?:option|opt)\s+([a-dA-D])\b"
+    r"|\b([A-D])\b"
+    r"|\b([a-d])\b(?=\s+(?:is|was|has|looks|seems)\b|\s*[=:])"
+)
 FOUR_LENGTHS_PATTERN = re.compile(
     r"\b(?:lengths?|options?|opts?)\s*[:=]?\s*(\d+)[\s,]+(\d+)[\s,]+(\d+)[\s,]+(\d+)\b",
     re.IGNORECASE,
 )
 PER_OPTION_LEN_PATTERN = re.compile(
-    r"(?:\b(?:option|opt)\s+([A-Da-d])|\b([A-D]))\s*(?:=|is|:)\s*(\d+)\b"
+    r"(?:\b(?:option|opt)\s+([a-dA-D])|\b([a-dA-D]))\s*(?:=|is|:)\s*(\d+)\b",
+    re.IGNORECASE,
 )
 STEM_PATTERN = re.compile(
     r"\b(?:stem|question|q)\s*(?:len|length)?\s*[:=]?\s*(\d+)\b"
@@ -52,7 +57,7 @@ TIED_PATTERN = re.compile(
     re.IGNORECASE,
 )
 PREDICATE_FIRST_PATTERN = re.compile(
-    r"\b(longest|shortest)\s*(?:is|:|=)\s*(?:option\s+|opt\s+)?([A-D])\b",
+    r"\b(longest|shortest)(?:\s+(?:option|opt|choice|one))?\s*(?:is|:|=)\s*(?:option\s+|opt\s+)?([a-dA-D])\b",
     re.IGNORECASE,
 )
 
@@ -116,12 +121,12 @@ def _apply_structural_cues(segment: str, targets: list[str], state: dict) -> Non
 
 def _apply_relative_length(segment: str, target: str, lens: dict[str, int], base: dict) -> None:
     """Apply qualitative length cues (longer/longest/shorter/shortest) to one option."""
-    if re.search(r"\b(?:much|way|far)\s+longer\b|\bvery\s+long\b", segment, re.I):
+    if re.search(r"\b(?:much|way|far)\s+(?:the\s+)?(?:longer|longest)\b|\bvery\s+long\b", segment, re.I):
         lens[target] = max(lens[target], base["very_long"])
     elif re.search(r"\b(?:longer|longest|long)\b", segment, re.I):
         lens[target] = max(lens[target], base["long"])
 
-    if re.search(r"\b(?:much|way|far)\s+shorter\b|\bvery\s+short\b", segment, re.I):
+    if re.search(r"\b(?:much|way|far)\s+(?:the\s+)?(?:shorter|shortest)\b|\bvery\s+short\b", segment, re.I):
         lens[target] = min(lens[target], base["very_short"])
     elif re.search(r"\b(?:shorter|shortest|short)\b", segment, re.I):
         lens[target] = min(lens[target], base["short"])
@@ -171,7 +176,7 @@ def parse_prompt(text: str) -> dict:
 
     for clause in re.split(r"[,;]", text):
         subjects = [
-            (m.start(), m.end(), (m.group(1) or m.group(2)).upper())
+            (m.start(), m.end(), (m.group(1) or m.group(2) or m.group(3)).upper())
             for m in OPTION_SUBJECT_PATTERN.finditer(clause)
         ]
         if not subjects:
